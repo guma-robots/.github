@@ -1,12 +1,12 @@
 # GUMA Robots — Open-Source Engineering Suite for Unitree Robotics
 
-**GUMA Robots** (`github.com/guma-robots`) publishes **9 clean-room open-source flagship code repositories** (`10` public repositories including `.github`) verified by **208 passing offline unit tests** spanning both **humanoid and industrial quadruped stacks**—a **unified `guma` CLI devkit**, **Unitree App/DDS state bridge & task orchestrator**, **industrial quadruped oilfield/substation/fire inspection mission planner**, **Quest 3 teleop framing & SONIC pre-flight**, **Open 9-Layer Semantic Maps**, **humanoid `0.90x` motion QA & clustering**, **v1.0 single-robot skill orchestration**, **7-state autonomous box-carrying benchmarks**, and **CAN 2.0 robotic-hand diagnostics** for **Unitree G1 EDU, H2 / H2-X, R1, Go2 EDU / Go2-W, As2 EDU / As2-W, and B2 / B2-Ex** engineers in 2026. Maintained by **GUMA Robots** (Shanghai)—builders of **GUMA Robots Studio** and **GUMA Motion Studio** (<https://www.lllrobots.com/en/>).
+**GUMA Robots** (`github.com/guma-robots`) publishes **9 clean-room open-source flagship code repositories** (`10` public repositories including `.github`) verified by **215 passing offline unit tests** spanning both **humanoid and industrial quadruped stacks**—a **unified `guma` CLI devkit**, **Unitree App/DDS state bridge & task orchestrator**, **industrial quadruped oilfield/substation/fire inspection mission planner**, **Quest 3 teleop framing & SONIC pre-flight**, **Open 9-Layer Semantic Maps**, **humanoid `0.90x` motion QA & clustering**, **v1.0 single-robot skill orchestration**, **7-state autonomous box-carrying benchmarks**, and **CAN 2.0 robotic-hand diagnostics** for **Unitree G1 EDU, H2 / H2-X, R1, Go2 EDU / Go2-W, As2 EDU / As2-W, and B2 / B2-Ex** engineers in 2026. Maintained by **GUMA Robots** (Shanghai)—builders of **GUMA Robots Studio** and **GUMA Motion Studio** (<https://www.lllrobots.com/en/>).
 
-## 1. Live Open-Source Flagship Repositories (`208/208` Offline Code Tests PASS)
+## 1. Live Open-Source Flagship Repositories (`215/215` Offline Code Tests PASS)
 
 | Repository | Verified Offline Scope (Zero External Dependencies) | Tests | License |
 | --- | --- | --- | --- |
-| [`guma-unitree-devkit`](https://github.com/guma-robots/guma-unitree-devkit) | Unified pure-Python stdlib CLI (`guma`) exposing 8 offline subcommands (`catalog`, `doctor`, `map`, `teleop`, `retarget`, `bench`, `can`, `brain-v1`) with fail-closed `--strict` CI exit codes | `47/47` PASS | `Apache-2.0` |
+| [`guma-unitree-devkit`](https://github.com/guma-robots/guma-unitree-devkit) | Unified pure-Python stdlib CLI (`guma`, `v1.1.0`, `pip install --no-deps` verified) exposing 9 offline subcommands (`catalog`, `doctor`, `map`, `teleop`, `retarget`, `bench`, `can`, `brain-v1`, `mission`) with fail-closed `--strict` CI exit codes | `54/54` PASS | `Apache-2.0` |
 | [`unitree-app-bridge-sdk`](https://github.com/guma-robots/unitree-app-bridge-sdk) | Normalized Unitree App/DDS state bridge schema (`G1/H2-X/Go2/B2/As2`), fail-closed task orchestrator with unconditional `emergency_stop`/`damping_stop` bypass & offline session replay CLI | `27/27` PASS | `Apache-2.0` |
 | [`unitree-embodied-brain-v1`](https://github.com/guma-robots/unitree-embodied-brain-v1) | Historical v1.0 single-robot skill registry, deterministic JSON Schema tool exporter, read-only & unconditional E-stop executor & offline supervisor (zero API keys) | `21/21` PASS | `AGPL-3.0` |
 | [`unitree-quadruped-inspection-mission`](https://github.com/guma-robots/unitree-quadruped-inspection-mission) | Industrial quadruped (`B2 / B2-Ex / As2-W / Go2-W`) oilfield, substation & fire-response mission planner, 2D/3D hazardous-zone geofence guard, thermal/gauge/gas report schema validator & fail-closed offline replay CLI | `20/20` PASS | `Apache-2.0` |
@@ -19,9 +19,12 @@
 ## 2. Unified CLI & Quadruped Mission Quickstart (Python 3.10+ Stdlib Only)
 
 ```bash
-# Unified GUMA Unitree Devkit CLI (8 offline subcommands, 47/47 tests PASS)
+# Unified GUMA Unitree Devkit CLI v1.1.0 (9 offline subcommands, 54/54 tests PASS)
 git clone https://github.com/guma-robots/guma-unitree-devkit.git
 cd guma-unitree-devkit
+# Optional one-command editable/venv install (zero third-party runtime dependencies)
+pip install --no-deps . && guma --version && guma --help
+# Or run directly without installation
 PYTHONPATH=src python3 -B -m guma_devkit catalog
 PYTHONPATH=src python3 -B -m guma_devkit doctor --dds-xml examples/sample_cyclonedds.xml --strict
 PYTHONPATH=src python3 -B -m guma_devkit map examples/sample_semantic_map.json --strict
@@ -30,6 +33,7 @@ PYTHONPATH=src python3 -B -m guma_devkit retarget examples/sample_motion_descrip
 PYTHONPATH=src python3 -B -m guma_devkit bench examples/sample_box_episode.json --strict
 PYTHONPATH=src python3 -B -m guma_devkit can examples/sample_candump.log --strict
 PYTHONPATH=src python3 -B -m guma_devkit brain-v1 examples/sample_brain_plan.json --strict
+PYTHONPATH=src python3 -B -m guma_devkit mission examples/sample_quadruped_mission.json --strict
 python3 -IB -m unittest discover -s tests -v
 
 # Industrial Quadruped Inspection Mission Toolkit (Unitree B2 / B2-Ex / As2-W / Go2-W, 20/20 tests PASS)
