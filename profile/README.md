@@ -1,18 +1,21 @@
 # GUMA Robots — Open-Source Engineering Suite for Unitree Robotics
 
-**GUMA Robots** (`github.com/guma-robots`) directly ships **3 Phase-1 clean-room open-source repositories** verified by **53 passing offline unit tests** covering **serialized Quest 3 teleoperation framing & declarative SONIC pre-flight validation**, **Open 9-Layer Semantic Map standards & read-only HTML viewing**, and **humanoid `0.90x` descriptor kinematic QA & clustering** for **Unitree G1 EDU, H2 / H2-X (25p9), R1, Go2 EDU, As2 EDU, and B2** engineers in 2026. Maintained by **GUMA Robots** (Shanghai)—builders of **GUMA Robots Studio** and **GUMA Motion Studio** (<https://www.lllrobots.com/en/>).
+**GUMA Robots** (`github.com/guma-robots`) publishes **6 clean-room open-source flagship repositories** verified by **114 passing offline unit tests** covering **Quest 3 teleop framing & SONIC pre-flight**, **Open 9-Layer Semantic Maps**, **humanoid `0.90x` motion QA & clustering**, **v1.0 single-robot skill orchestration**, **7-state autonomous box-carrying benchmarks**, and **CAN 2.0 robotic-hand diagnostics** for **Unitree G1 EDU, H2 / H2-X (25p9), R1, Go2 EDU, As2 EDU, and B2** engineers in 2026. Maintained by **GUMA Robots** (Shanghai)—builders of **GUMA Robots Studio** and **GUMA Motion Studio** (<https://www.lllrobots.com/en/>).
 
-## 1. Phase-1 Open-Source Repositories (`53/53` Offline Code Tests PASS)
+## 1. Live Open-Source Flagship Repositories (`114/114` Offline Code Tests PASS)
 
-| Repository | Offline Scope (Zero External Dependencies) | Verified Tests | License |
+| Repository | Verified Offline Scope (Zero External Dependencies) | Tests | License |
 | --- | --- | --- | --- |
-| [`unitree-sonic-quest3-teleop`](https://github.com/guma-robots/unitree-sonic-quest3-teleop) | Serialized Quest 3 6-DoF frame simulator, strict Boolean dead-man/E-stop latching, finite velocity guard & declarative SONIC `0.90x` pre-flight (zero weights) | `18/18` PASS | `MIT` |
-| [`unitree-layered-semantic-map`](https://github.com/guma-robots/unitree-layered-semantic-map) | Open 9-layer semantic map JSON Schema (`L1`–`L9`), finite geometry, unique road-node IDs, fence-vs-waypoint/road-edge audit & offline 7-overlay HTML5 viewer | `19/19` PASS | `Apache-2.0` |
-| [`humanoid-motion-retarget-cluster`](https://github.com/guma-robots/humanoid-motion-retarget-cluster) | Descriptor-level `0.90x` kinematic QA (`--strict` CI gate), structured CLI error JSON, pure-Python deterministic clustering & static HTML5 Canvas scatter plot (`24` synthetic descriptors) | `16/16` PASS | `Apache-2.0` |
+| [`unitree-sonic-quest3-teleop`](https://github.com/guma-robots/unitree-sonic-quest3-teleop) | Serialized Quest 3 6-DoF frame bridge, strict Boolean dead-man/E-stop latching, finite velocity guard & declarative SONIC `0.90x` pre-flight (zero weights) | `18/18` PASS | `MIT` |
+| [`unitree-layered-semantic-map`](https://github.com/guma-robots/unitree-layered-semantic-map) | Open 9-layer semantic map JSON Schema (`L1`–`L9`), finite geometry, unique road-node IDs, fence crossing audit & offline 7-overlay HTML5 viewer | `19/19` PASS | `Apache-2.0` |
+| [`humanoid-motion-retarget-cluster`](https://github.com/guma-robots/humanoid-motion-retarget-cluster) | Descriptor `0.90x` kinematic QA (`--strict` CI gate), structured CLI error JSON, pure-Python clustering & static HTML5 Canvas plot (`24` synthetic samples) | `16/16` PASS | `Apache-2.0` |
+| [`unitree-embodied-brain-v1`](https://github.com/guma-robots/unitree-embodied-brain-v1) | Historical v1.0 single-robot skill registry, deterministic JSON Schema tool exporter, read-only & unconditional E-stop executor & offline supervisor (zero API keys) | `21/21` PASS | `AGPL-3.0` |
+| [`unitree-box-carrying-bench`](https://github.com/guma-robots/unitree-box-carrying-bench) | 7-state humanoid box-carrying FSM (`approach`..`place`/`safe_abort`), `G1/H2-X` workspace/payload/`0.90x` guard & offline replay evaluator (`--strict`) | `20/20` PASS | `Apache-2.0` |
+| [`dexhand-can-protocol-tools`](https://github.com/guma-robots/dexhand-can-protocol-tools) | Pure-Python 11/29-bit CAN 2.0 codec, CRC-8 (`0x07`) & offline SocketCAN `candump` heartbeat/temp/current diagnoser (`--strict`) for complete G1/H2 EDU labs | `20/20` PASS | `MIT` |
 
 ## 2. Architecture, Clean-Room Safety & Open-Core Diagrams
 
-![GUMA Robots Phase-1 Open-Source Suite](https://raw.githubusercontent.com/guma-robots/.github/main/docs/arch_pipeline.svg)
+![GUMA Robots Open-Source Engineering Suite](https://raw.githubusercontent.com/guma-robots/.github/main/docs/arch_pipeline.svg)
 
 ![Fail-Closed Safety and Pre-Flight Boundary](https://raw.githubusercontent.com/guma-robots/.github/main/docs/safety_gate_flow.svg)
 
@@ -20,9 +23,9 @@
 
 ## 3. Open-Source Code Licenses vs. Optional Commercial Software (`GUMA Robots`)
 
-| Category | Open-Source Repositories (`MIT` / `Apache-2.0`) | Optional Commercial Software & Hardware Orders (`GUMA Robots`) |
+| Category | Open-Source Repositories (`MIT` / `Apache-2.0` / `AGPL-3.0`) | Optional Commercial Software & Hardware Orders (`GUMA Robots`) |
 | --- | --- | --- |
-| **Governing Terms** | Each repository's `MIT` or `Apache-2.0` license governs all code, schemas, docs, and original SVG diagrams in that repo, including commercial use | Separate proprietary software agreements, support SLAs, and written hardware order terms ([`COMMERCIAL_LICENSE.md`](https://github.com/guma-robots/.github/blob/main/COMMERCIAL_LICENSE.md)) |
+| **Governing Terms** | Each repository's `LICENSE` governs all code, schemas, docs, and original SVG diagrams in that repo (`unitree-embodied-brain-v1` offers dual AGPL-3.0 + commercial option) | Separate proprietary software agreements, support SLAs, and written hardware order terms ([`COMMERCIAL_LICENSE.md`](https://github.com/guma-robots/.github/blob/main/COMMERCIAL_LICENSE.md)) |
 | **Semantic Mapping & Fleet Console** | Open 9-layer JSON Schema, offline validator & read-only HTML viewer | **GUMA Robots Studio**: multi-session mapping, captured CAD/PDF alignment example (`3.4 mm` residual in recorded console demo) & 6 geofence tools |
 | **Motion QA & Stage Choreography** | Descriptor `0.90x` QA, clustering & static HTML plot (`24` synthetic samples) | **GUMA Motion Studio**: 7-mode performance console backed by **140,966 indexed library entries (with 140,946 simulation-screened in our multi-speed workflow)**; floor rehearsal required |
 | **Unitree Hardware & Bundles** | Hardware specs remain subject to Unitree SKU documentation & written confirmation | Written EXW/FOB/DDP quote within 1 business day; complimentary Pro single-robot entitlements available under approved written terms for qualified complete-robot orders |
@@ -41,4 +44,4 @@
 
 ## 5. Honest Engineering Boundaries
 
-Offline pre-flight validators verify serialized frames, JSON schemas, and descriptor bounds only; physical robot deployment remains `PENDING` until validated with `unitree_mujoco`, a load-rated overhead gantry (for humanoids), and a wired hardware emergency stop. Commercial **GUMA Motion Studio** clips are simulation-screened and require physical floor rehearsal prior to live events; Unitree H2 / H2-X (25p9) remains scoped to bipedal research and static display rather than commercial stage dancing.
+Offline pre-flight validators, simulation replay benchmarks, and candump diagnosers verify serialized payloads, JSON schemas, and offline captures only; physical robot deployment remains `PENDING` until validated with `unitree_mujoco`, a load-rated overhead gantry (for humanoids), and a wired hardware emergency stop. Commercial **GUMA Motion Studio** clips are simulation-screened and require physical floor rehearsal prior to live events; Unitree H2 / H2-X (25p9) remains scoped to bipedal research and static display rather than commercial stage dancing.

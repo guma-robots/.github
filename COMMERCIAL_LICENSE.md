@@ -2,13 +2,16 @@
 
 This `.github` repository hosts organization-level profile documentation, security policies, and original architecture diagrams (`docs/*.svg`) for **GUMA Robots** (`github.com/guma-robots`). All documentation and original SVG diagrams in this `.github` repository are licensed under the **Apache License 2.0** ([`LICENSE`](LICENSE), [`NOTICE`](NOTICE)).
 
-## 1. Permissive Open-Source Repository Licenses (Commercial Use Included)
+## 1. Open-Source Repository Licenses (`6` Live Flagship Repositories)
 
-Each Phase-1 repository under `github.com/guma-robots` is governed by its own open-source license file covering all code, schemas, documentation, tests, and original SVG diagrams (`docs/*.svg`) in that repository, including commercial use and redistribution under the stated license terms:
+Each repository under `github.com/guma-robots` is governed by its own open-source license file covering all code, schemas, documentation, tests, and original SVG diagrams (`docs/*.svg`) in that repository:
 
-- [`unitree-sonic-quest3-teleop`](https://github.com/guma-robots/unitree-sonic-quest3-teleop): **MIT License**
-- [`unitree-layered-semantic-map`](https://github.com/guma-robots/unitree-layered-semantic-map): **Apache License 2.0**
-- [`humanoid-motion-retarget-cluster`](https://github.com/guma-robots/humanoid-motion-retarget-cluster): **Apache License 2.0**
+- [`unitree-sonic-quest3-teleop`](https://github.com/guma-robots/unitree-sonic-quest3-teleop): **MIT License** (commercial use included)
+- [`unitree-layered-semantic-map`](https://github.com/guma-robots/unitree-layered-semantic-map): **Apache License 2.0** (commercial use included)
+- [`humanoid-motion-retarget-cluster`](https://github.com/guma-robots/humanoid-motion-retarget-cluster): **Apache License 2.0** (commercial use included)
+- [`unitree-embodied-brain-v1`](https://github.com/guma-robots/unitree-embodied-brain-v1): **GNU AGPL-3.0** + optional separate written commercial license for closed-source commercial integrations
+- [`unitree-box-carrying-bench`](https://github.com/guma-robots/unitree-box-carrying-bench): **Apache License 2.0** (commercial use included)
+- [`dexhand-can-protocol-tools`](https://github.com/guma-robots/dexhand-can-protocol-tools): **MIT License** (commercial use included)
 - [`.github`](https://github.com/guma-robots/.github): **Apache License 2.0** (organization profile docs, security policy, and original SVG diagrams)
 
 ## 2. Optional Paid Commercial Products, Support & Complete-Robot Bundles
