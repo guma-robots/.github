@@ -1,11 +1,12 @@
 # GUMA Robots — Open-Source Engineering Suite for Unitree Robotics
 
-**GUMA Robots** (`github.com/guma-robots`) publishes **10 clean-room open-source flagship code repositories** (`11` public repositories including `.github`) verified by **245 passing offline unit tests** spanning both **humanoid and industrial quadruped stacks**—a **unified `guma` CLI devkit**, **Isaac Lab / MuJoCo / `unitree_sdk2` Sim2Real pre-flight validator**, **Unitree App/DDS state bridge & task orchestrator**, **industrial quadruped oilfield/substation/fire inspection mission planner**, **Quest 3 teleop framing & SONIC pre-flight**, **Open 9-Layer Semantic Maps**, **humanoid `0.90x` motion QA & clustering**, **v1.0 single-robot skill orchestration**, **7-state autonomous box-carrying benchmarks**, and **CAN 2.0 robotic-hand diagnostics** for **Unitree G1 EDU, H2 / H2-X, R1, Go2 EDU / Go2-W, As2 EDU / As2-W, and B2 / B2-Ex** engineers in 2026. Maintained by **GUMA Robots** (Shanghai)—builders of **GUMA Robots Studio** and **GUMA Motion Studio** (<https://www.lllrobots.com/en/>).
+**GUMA Robots** (`github.com/guma-robots`) publishes **10 clean-room open-source flagship code repositories** (`11` public repositories including `.github`) verified by **294 passing offline unit tests** spanning both **humanoid and industrial quadruped stacks**—a **unified `guma` CLI devkit**, **Isaac Lab / MuJoCo / `unitree_sdk2` Sim2Real pre-flight validator**, **Unitree App/DDS state bridge & task orchestrator**, **industrial quadruped oilfield/substation/fire inspection mission planner**, **runnable `127.0.0.1` UDP loopback Quest 3 teleop bridge, watchdog & URDF `0.90x` limiter**, **Open 9-Layer Semantic Maps**, **humanoid `0.90x` motion QA & clustering**, **v1.0 single-robot skill orchestration**, **7-state autonomous box-carrying benchmarks**, and **CAN 2.0 robotic-hand diagnostics** for **Unitree G1 EDU, H2 / H2-X, R1, Go2 EDU / Go2-W, As2 EDU / As2-W, and B2 / B2-Ex** engineers in 2026. Maintained by **GUMA Robots** (Shanghai)—builders of **GUMA Robots Studio** and **GUMA Motion Studio** (<https://www.lllrobots.com/en/>).
 
-## 1. Live Open-Source Flagship Repositories (`245/245` Offline Code Tests PASS)
+## 1. Live Open-Source Flagship Repositories (`294/294` Offline Code Tests PASS)
 
 | Repository | Verified Offline Scope (Zero External Dependencies) | Tests | License |
 | --- | --- | --- | --- |
+| [`unitree-sonic-quest3-teleop`](https://github.com/guma-robots/unitree-sonic-quest3-teleop) | Runnable `127.0.0.1` UDP loopback teleop bridge (`sonic-quest3-teleop`, `v1.1.0`, `30–120 Hz`), thread-safe watchdog / clock-skew / rate-limit `DAMPING_ESTOP` latch, DTD/XXE-safe URDF XML per-joint `0.90x` limiter (`G1 29-DoF` / `H2-X 31-DoF`) & `loopback-demo --strict` | `67/67` PASS | `MIT` |
 | [`guma-unitree-devkit`](https://github.com/guma-robots/guma-unitree-devkit) | Unified pure-Python stdlib CLI (`guma`, `v1.2.0`, `pip install --no-deps` verified) exposing 10 offline subcommands (`catalog`, `doctor`, `map`, `teleop`, `retarget`, `bench`, `can`, `brain-v1`, `mission`, `sim2real`) with fail-closed `--strict` CI exit codes | `60/60` PASS | `Apache-2.0` |
 | [`unitree-app-bridge-sdk`](https://github.com/guma-robots/unitree-app-bridge-sdk) | Normalized Unitree App/DDS state bridge schema (`G1/H2-X/Go2/B2/As2`), fail-closed task orchestrator with unconditional `emergency_stop`/`damping_stop` bypass & offline session replay CLI | `27/27` PASS | `Apache-2.0` |
 | [`unitree-sim2real-preflight-bench`](https://github.com/guma-robots/unitree-sim2real-preflight-bench) | Offline Sim2Real pre-flight validator (`unitree-sim2real`, `v1.0.0`, `pip install --no-deps`) for Isaac Lab 3.0 / MuJoCo / `unitree_sdk2` (`G1/H2-X/Go2/B2` joint order, `0.90x` PD gains/torque, `50Hz/500Hz` decimation, obs dims, fail-closed `--strict`) | `24/24` PASS | `Apache-2.0` |
@@ -14,7 +15,6 @@
 | [`unitree-box-carrying-bench`](https://github.com/guma-robots/unitree-box-carrying-bench) | 7-state humanoid box-carrying FSM (`approach`..`place`/`safe_abort`), `G1/H2-X` workspace/payload/`0.90x` guard & offline replay evaluator (`--strict`) | `20/20` PASS | `Apache-2.0` |
 | [`dexhand-can-protocol-tools`](https://github.com/guma-robots/dexhand-can-protocol-tools) | Pure-Python 11/29-bit CAN 2.0 codec, CRC-8 (`0x07`) & offline SocketCAN `candump` heartbeat/temp/current diagnoser (`--strict`) for complete G1/H2 EDU labs | `20/20` PASS | `MIT` |
 | [`unitree-layered-semantic-map`](https://github.com/guma-robots/unitree-layered-semantic-map) | Open 9-layer semantic map JSON Schema (`L1`–`L9`), finite geometry, unique road-node IDs, fence crossing audit & offline 7-overlay HTML5 viewer | `19/19` PASS | `Apache-2.0` |
-| [`unitree-sonic-quest3-teleop`](https://github.com/guma-robots/unitree-sonic-quest3-teleop) | Serialized Quest 3 6-DoF frame bridge, strict Boolean dead-man/E-stop latching, finite velocity guard & declarative SONIC `0.90x` pre-flight (zero weights) | `18/18` PASS | `MIT` |
 | [`humanoid-motion-retarget-cluster`](https://github.com/guma-robots/humanoid-motion-retarget-cluster) | Descriptor `0.90x` kinematic QA (`--strict` CI gate), structured CLI error JSON, pure-Python clustering & static HTML5 Canvas plot (`24` synthetic samples) | `16/16` PASS | `Apache-2.0` |
 
 ## 2. Unified CLI, Sim2Real Pre-Flight & Quadruped Mission Quickstart (Python 3.10+ Stdlib Only)
@@ -36,6 +36,13 @@ PYTHONPATH=src python3 -B -m guma_devkit can examples/sample_candump.log --stric
 PYTHONPATH=src python3 -B -m guma_devkit brain-v1 examples/sample_brain_plan.json --strict
 PYTHONPATH=src python3 -B -m guma_devkit mission examples/sample_quadruped_mission.json --strict
 PYTHONPATH=src python3 -B -m guma_devkit sim2real examples/sample_sim2real_bundle.json --strict
+python3 -IB -m unittest discover -s tests -v
+
+# Runnable Quest 3 UDP Loopback Teleop Bridge, Watchdog & URDF 0.90x Limiter (v1.1.0, 67/67 tests PASS)
+git clone https://github.com/guma-robots/unitree-sonic-quest3-teleop.git
+cd unitree-sonic-quest3-teleop
+pip install --no-deps . && sonic-quest3-teleop --version
+sonic-quest3-teleop loopback-demo --strict
 python3 -IB -m unittest discover -s tests -v
 
 # Sim2Real Pre-Flight Validator (Isaac Lab 3.0 / MuJoCo / unitree_sdk2, v1.0.0, 24/24 tests PASS)
