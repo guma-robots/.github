@@ -1,7 +1,7 @@
 <div align="center">
   <img src="https://www.lllrobots.com/assets/github-media/hero_banner_guma_unitree.png" alt="GUMA Robots — Open-Source Software Stack for Unitree Robots" width="100%">
   <h1>GUMA Robots</h1>
-  <p><strong>Open-source engineering stack for Unitree G1, H2-X, R1, Go2, As2-W &amp; B2 robots — Meta Quest 3 teleoperation, 9-layer 3D semantic maps, Sim-to-Real checks, and industrial patrol workflows.</strong></p>
+  <p><strong>Open-source runnable engineering stack for Unitree G1, H2-X, R1, Go2, As2-W &amp; B2 robots — browser 9-layer semantic map editor + Nav2 KeepoutFilter exporter, Quest 3 WebXR + 7-DoF IK + MuJoCo/SDK2 teleop, local HTTP/SSE/WebSocket control bridge, and ROS 2 CycloneDDS recipes.</strong></p>
   <p>
     <span>🌎 <strong>English</strong></span> |
     <a href="https://github.com/guma-robots/guma-unitree-devkit/blob/main/README_zh.md">🇨🇳 简体中文</a>
@@ -42,13 +42,13 @@
     </td>
     <td align="center" width="50%">
       <a href="https://www.lllrobots.com/assets/github-media/vid_g1_teleop_sonic_1080p.mp4"><img src="https://www.lllrobots.com/assets/github-media/gif_g1_teleop_sonic.gif" width="100%" alt="Quest 3 + SONIC Whole-Body Teleoperation"></a><br>
-      <strong>Quest 3 + SONIC Whole-Body Teleop</strong><br><sub>30–120 Hz UDP loopback bridge, URDF joint limits &amp; watchdog E-stop</sub>
+      <strong>Quest 3 WebXR + 7-DoF IK Teleop (<code>v2.0.0</code>)</strong><br><sub>Browser/Quest 3 WebXR console, 7-DoF DLS IK, MuJoCo 3.10/4.0 &amp; <code>rt/arm_sdk</code></sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <a href="https://www.lllrobots.com/assets/github-media/vid_semantic_map_studio_1080p.mp4"><img src="https://www.lllrobots.com/assets/github-media/gif_semantic_map_studio.gif" width="100%" alt="9-Layer 3D Semantic SLAM Map"></a><br>
-      <strong>9-Layer 3D Semantic SLAM Map</strong><br><sub>Multi-zone navigation waypoints, obstacle zones &amp; safety geofences</sub>
+      <a href="https://www.lllrobots.com/assets/github-media/vid_semantic_map_studio_1080p.mp4"><img src="https://www.lllrobots.com/assets/github-media/gif_semantic_map_studio.gif" width="100%" alt="9-Layer Semantic Map Editor and Nav2 KeepoutFilter"></a><br>
+      <strong>9-Layer Semantic Map Editor &amp; Nav2 (<code>v2.0.0</code>)</strong><br><sub>Browser map editor, ROS 2 <code>.pgm/.yaml</code> &amp; <code>.pcd</code> import, Nav2 <code>KeepoutFilter</code> export &amp; multi-floor A*</sub>
     </td>
     <td align="center" width="50%">
       <a href="https://www.lllrobots.com/assets/github-media/vid_as2w_oilfield_mission_1080p.mp4"><img src="https://www.lllrobots.com/assets/github-media/gif_as2w_oilfield_mission.gif" width="100%" alt="Unitree As2-W Oilfield Inspection Digital Twin"></a><br>
@@ -59,17 +59,18 @@
 
 ## ⭐ Core Repositories
 
-Start with **`guma-unitree-devkit`** (unified CLI, `ROS 2` CycloneDDS Docker setup, MuJoCo &amp; `unitree_sdk2_python` recipes) or explore the three standalone engineering pillars:
+Start with **`guma-unitree-devkit` (`v1.3.0`)** (unified CLI, `ROS 2` CycloneDDS Docker setup, MuJoCo &amp; `unitree_sdk2_python` recipes) or run any of the standalone `v2.0.0` tools directly:
 
 | Repository | Scope | License |
 | --- | --- | --- |
-| 🏆 **[`guma-unitree-devkit`](https://github.com/guma-robots/guma-unitree-devkit)** | **GUMA Unitree Toolkit** — unified CLI, ROS 2 / CycloneDDS Docker environment, MuJoCo &amp; SDK2 starter recipes for Unitree G1, H2-X, R1, Go2, As2-W &amp; B2 | `Apache-2.0` |
-| 🧱 **[`unitree-sonic-quest3-teleop`](https://github.com/guma-robots/unitree-sonic-quest3-teleop)** | Local `127.0.0.1` UDP teleoperation bridge (`30–120 Hz`), URDF per-joint `0.90x` limiter, and latched E-stop watchdog for G1 &amp; H2-X | `MIT` |
-| 🧱 **[`unitree-layered-semantic-map`](https://github.com/guma-robots/unitree-layered-semantic-map)** | Open 9-layer 3D semantic map schema, multi-floor A* routing, safety geofences &amp; standalone HTML5 viewer | `Apache-2.0` |
-| 🧱 **[`unitree-quadruped-inspection-mission`](https://github.com/guma-robots/unitree-quadruped-inspection-mission)** | Autonomous patrol mission planner, 3D hazard geofences &amp; thermal/gauge/gas reporting for Unitree B2, B2-Ex, As2-W &amp; Go2-W | `Apache-2.0` |
+| 🏆 **[`guma-unitree-devkit`](https://github.com/guma-robots/guma-unitree-devkit)** (`v1.3.0`) | **GUMA Unitree Toolkit** — unified `guma` CLI, ROS 2 Humble + CycloneDDS 0.10.x Docker recipe, MuJoCo G1 PD guard &amp; `unitree_sdk2_python` state monitor | `Apache-2.0` |
+| 🧱 **[`unitree-layered-semantic-map`](https://github.com/guma-robots/unitree-layered-semantic-map)** (`v2.0.0`) | Local browser 9-layer semantic map editor (`unitree-semantic-map edit`), ROS 2 `.pgm/.yaml` &amp; ASCII `.pcd` importer, Nav2 `KeepoutFilter` + `FollowWaypoints` exporter &amp; multi-floor A* router | `Apache-2.0` |
+| 🧱 **[`unitree-sonic-quest3-teleop`](https://github.com/guma-robots/unitree-sonic-quest3-teleop)** (`v2.0.0`) | Interactive browser &amp; Meta Quest 3 WebXR console (`127.0.0.1:8766`), pure-Python 7-DoF dual-arm DLS IK, `MuJoCo` (`3.10` &amp; `4.0`) + `unitree_sdk2_python` `rt/arm_sdk` backends, `0.90x` URDF limiter &amp; E-stop watchdog | `MIT` |
+| 🧱 **[`unitree-app-bridge-sdk`](https://github.com/guma-robots/unitree-app-bridge-sdk)** (`v2.0.0`) | Local HTTP + SSE + RFC 6455 WebSocket robot control bridge (`unitree-bridge`, `127.0.0.1:8899`) with HTML5 telemetry/WASD/E-stop cockpit, 50 Hz `--backend sim` &amp; official `unitree_sdk2_python` `--backend sdk2` (`G1`/`Go2`/`B2`) | `Apache-2.0` |
+| 🧱 **[`unitree-quadruped-inspection-mission`](https://github.com/guma-robots/unitree-quadruped-inspection-mission)** (`v1.0.1`) | Autonomous patrol mission planner, 3D hazard geofences &amp; thermal/gauge/gas reporting for Unitree B2, B2-Ex, As2-W &amp; Go2-W | `Apache-2.0` |
 
 <details>
-<summary><strong>📦 Companion Modules (6 focused packages integrated into GUMA Unitree Toolkit)</strong></summary>
+<summary><strong>📦 Companion Modules (5 focused packages integrated into GUMA Unitree Toolkit)</strong></summary>
 
 | Module | Focus | License |
 | --- | --- | --- |
@@ -77,7 +78,6 @@ Start with **`guma-unitree-devkit`** (unified CLI, `ROS 2` CycloneDDS Docker set
 | [`unitree-box-carrying-bench`](https://github.com/guma-robots/unitree-box-carrying-bench) | 7-state humanoid box-carrying state machine, workspace/payload checks &amp; replay evaluator (`G1 / H2-X`) | `Apache-2.0` |
 | [`humanoid-motion-retarget-cluster`](https://github.com/guma-robots/humanoid-motion-retarget-cluster) | Humanoid motion retargeting QA, joint-limit checks, clustering &amp; HTML5 scatter-plot viewer | `Apache-2.0` |
 | [`unitree-embodied-brain-v1`](https://github.com/guma-robots/unitree-embodied-brain-v1) | Open skill registry, JSON Schema LLM/VLM tool exporter &amp; command trace simulator for Unitree robots | `AGPL-3.0` |
-| [`unitree-app-bridge-sdk`](https://github.com/guma-robots/unitree-app-bridge-sdk) | Lightweight App/DDS state bridge schema, task command orchestrator &amp; session replay CLI | `Apache-2.0` |
 | [`dexhand-can-protocol-tools`](https://github.com/guma-robots/dexhand-can-protocol-tools) | Low-level CAN 2.0A/2.0B frame codec, CRC-8 checker &amp; SocketCAN log replay utility for robotic actuators | `MIT` |
 
 </details>
@@ -96,5 +96,5 @@ Start with **`guma-unitree-devkit`** (unified CLI, `ROS 2` CycloneDDS Docker set
 
 ## 📄 License & Maintainer
 
-Open-source repositories are licensed under **Apache-2.0**, **MIT**, or **AGPL-3.0** (see each repository's `LICENSE`).
-Maintained by [GUMA Robots](https://www.lllrobots.com/) — commercial fleet &amp; motion tools: GUMA Robots Studio &amp; GUMA Motion Studio.
+Open-source repositories are licensed under **Apache-2.0**, **MIT**, or **AGPL-3.0** (see each repository's `LICENSE`).  
+Maintained by [GUMA Robots](https://www.lllrobots.com/).
