@@ -76,9 +76,9 @@ Start with **`guma-unitree-devkit` (`v1.3.0`)** (unified CLI, `ROS 2` CycloneDDS
 | --- | --- | --- |
 | [`unitree-sim2real-preflight-bench`](https://github.com/guma-robots/unitree-sim2real-preflight-bench) | Sim-to-Real deployment checker across Isaac Lab 3.0, MuJoCo &amp; `unitree_sdk2` (`G1 / H2-X / Go2 / B2`) | `Apache-2.0` |
 | [`unitree-box-carrying-bench`](https://github.com/guma-robots/unitree-box-carrying-bench) | 7-state humanoid box-carrying state machine, workspace/payload checks &amp; replay evaluator (`G1 / H2-X`) | `Apache-2.0` |
-| [`humanoid-motion-retarget-cluster`](https://github.com/guma-robots/humanoid-motion-retarget-cluster) | Humanoid motion retargeting QA, joint-limit checks, clustering &amp; HTML5 scatter-plot viewer | `Apache-2.0` |
+| [`humanoid-motion-retarget-cluster`](https://github.com/guma-robots/humanoid-motion-retarget-cluster) (`v2.0.1`) | Zero-dependency `.bvh` → Unitree G1 29-DoF / H2-X 31-DoF kinematic retargeting CLI, native `.npz` export (`unitree_rl_mjlab` / MuJoCo) &amp; browser 3D skeleton + `0.90x` joint-limit heatmap viewer | `Apache-2.0` |
 | [`unitree-embodied-brain-v1`](https://github.com/guma-robots/unitree-embodied-brain-v1) | Open skill registry, JSON Schema LLM/VLM tool exporter &amp; command trace simulator for Unitree robots | `AGPL-3.0` |
-| [`dexhand-can-protocol-tools`](https://github.com/guma-robots/dexhand-can-protocol-tools) | Low-level CAN 2.0A/2.0B frame codec, CRC-8 checker &amp; SocketCAN log replay utility for robotic actuators | `MIT` |
+| [`dexhand-can-protocol-tools`](https://github.com/guma-robots/dexhand-can-protocol-tools) (`v2.0.0`) | Linux SocketCAN (`can0`/`vcan0`) + 50 Hz loopback CAN 2.0 codec, browser 6-finger slider &amp; grasp-preset testbench (`dexhand-can serve`) with E-stop &amp; `candump` overcurrent/drop/CRC-8 diagnostics | `MIT` |
 
 </details>
 
