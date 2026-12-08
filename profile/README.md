@@ -1,7 +1,6 @@
 <div align="center">
-  <img src="https://www.lllrobots.com/assets/github-media/hero_banner_guma_unitree.png" alt="GUMA Robots — Open-Source Software Stack for Unitree Robots" width="100%">
-  <h1>GUMA Robots</h1>
-  <p><strong>10/10 runnable open-source engineering repositories for Unitree G1, H2-X, R1, Go2, As2-W &amp; B2 robots (433 verified unit tests, pure Python 3.10+ stdlib) — browser 9-layer semantic map editor + Nav2 exporter, Quest 3 WebXR + 7-DoF IK teleop, HTTP/SSE/WebSocket control bridge, CycloneDDS Doctor + ROS 2 Docker, 50 Hz box-carrying &amp; patrol simulators, and embodied skill-DAG safety sandbox.</strong></p>
+  <h1>GUMA Robots · Embodied Intelligence &amp; Whole-Body Systems</h1>
+  <p><strong>Embodied autonomy, zero-teleop spatial exploration, and physics-consistent whole-body motion synthesis for humanoid and quadruped robots (Unitree G1, H2-X, R1, Go2, As2-W, B2-Ex).</strong></p>
   <p>
     <span>🌎 <strong>English</strong></span> |
     <a href="https://github.com/guma-robots/guma-unitree-devkit/blob/main/README_zh.md">🇨🇳 简体中文</a>
@@ -9,58 +8,33 @@
   <p>
     <a href="https://github.com/guma-robots/guma-unitree-devkit/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0_%7C_MIT-2563EB?style=flat-square" alt="License"></a>
     <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.10+"></a>
-    <img src="https://img.shields.io/badge/Unitree-G1%20%7C%20H2--X%20%7C%20R1%20%7C%20Go2%20%7C%20As2--W%20%7C%20B2--Ex-0F172A?style=flat-square" alt="Unitree Whole Robots">
-    <img src="https://img.shields.io/badge/Repos-10%2F10_Runnable-16A34A?style=flat-square" alt="10 of 10 Runnable">
-    <img src="https://img.shields.io/badge/Tests-433_Passing-16A34A?style=flat-square" alt="433 Passing Unit Tests">
-  </p>
-  <p>
-    <a href="#-real-hardware-demos"><strong>Real-Hardware Demos</strong></a> ·
-    <a href="#-core-repositories"><strong>Core Repositories</strong></a> ·
-    <a href="#-supported-unitree-robots"><strong>Supported Robots</strong></a> ·
-    <a href="#-hardware-safety-note"><strong>Safety</strong></a> ·
-    <a href="#-license--maintainer"><strong>License</strong></a>
+    <img src="https://img.shields.io/badge/Platforms-Unitree_G1_%7C_H2--X_%7C_Go2_%7C_As2--W_%7C_B2--Ex-0F172A?style=flat-square" alt="Supported Robot Platforms">
   </p>
 </div>
 
-## 🎬 Real-Hardware Demos
+## Multi-Scenario Hardware Demonstrations
 
-> Click any animation below to watch the full **1080p HD** clip.
-
-<p align="center">
-  <a href="https://www.lllrobots.com/assets/github-media/vid_guma_motion_studio_girlgroup_split_en_1080p.mp4"><img src="https://www.lllrobots.com/assets/github-media/gif_guma_motion_studio_girlgroup_split.gif" width="96%" alt="AI Multi-Robot Choreography vs Real Unitree G1 — Side-by-Side 4-Step Pipeline"></a><br>
-  <strong>AI Multi-Robot Choreography vs Real Unitree G1 (Side-by-Side)</strong><br>
-  <sub>Left: 4-step beat decomposition, 5-formation synthesis, 50 Hz SONIC 1.1 collision/joint-limit gate &amp; sync export · Right: synchronized physical Unitree G1 stage execution (click for 1080p MP4)</sub>
-</p>
+> Click any preview below to view the full **1080p** hardware recording.
 
 <table>
   <tr>
     <td align="center" width="50%">
-      <a href="https://www.lllrobots.com/assets/github-media/vid_g1_stage_choreo_1080p.mp4"><img src="https://www.lllrobots.com/assets/github-media/gif_g1_stage_choreo.gif" width="100%" alt="Unitree G1 Multi-Robot Stage Choreography"></a><br>
-      <strong>Unitree G1 Multi-Robot Choreography</strong><br><sub>Synchronized multi-G1 stage routines</sub>
+      <a href="https://www.lllrobots.com/assets/github-media/vid_g1_battle_1080p.mp4"><img src="https://www.lllrobots.com/assets/github-media/gif_g1_battle.gif" width="100%" alt="Unitree G1 Dynamic Whole-Body Sparring"></a><br>
+      <strong>Dynamic Whole-Body Balance &amp; Sparring (Unitree G1)</strong><br><sub>High-dynamic dual-humanoid disturbance recovery and contact stabilization</sub>
     </td>
-    <td align="center" width="50%">
-      <a href="https://www.lllrobots.com/assets/github-media/vid_g1_battle_1080p.mp4"><img src="https://www.lllrobots.com/assets/github-media/gif_g1_battle.gif" width="100%" alt="Unitree G1-Boxing Live Arena Battle"></a><br>
-      <strong>Unitree G1 Dynamic Sparring</strong><br><sub>Dual-humanoid real-time balance &amp; recovery</sub>
-    </td>
-  </tr>
-  <tr>
     <td align="center" width="50%">
       <a href="https://www.lllrobots.com/assets/github-media/vid_g1_box_carrying_1080p.mp4"><img src="https://www.lllrobots.com/assets/github-media/gif_g1_box_carrying.gif" width="100%" alt="Unitree G1 Autonomous Box Carrying"></a><br>
-      <strong>Unitree G1 Autonomous Box Carrying (<code>v2.0.0</code>)</strong><br><sub>50 Hz ZMP &amp; torque/slip physics simulator, Canvas Studio, Monte-Carlo sweep &amp; MuJoCo MJCF exporter</sub>
-    </td>
-    <td align="center" width="50%">
-      <a href="https://www.lllrobots.com/assets/github-media/vid_g1_teleop_sonic_1080p.mp4"><img src="https://www.lllrobots.com/assets/github-media/gif_g1_teleop_sonic.gif" width="100%" alt="Quest 3 + SONIC Whole-Body Teleoperation"></a><br>
-      <strong>Quest 3 WebXR + 7-DoF IK Teleop (<code>v2.0.0</code>)</strong><br><sub>Browser/Quest 3 WebXR console, 7-DoF DLS IK, MuJoCo 3.10/4.0 &amp; <code>rt/arm_sdk</code></sub>
+      <strong>Autonomous Loco-Manipulation (Unitree G1)</strong><br><sub>Bimanual box carrying with workspace, slip, and <code>0.90x</code> torque envelopes</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <a href="https://www.lllrobots.com/assets/github-media/vid_semantic_map_studio_1080p.mp4"><img src="https://www.lllrobots.com/assets/github-media/gif_semantic_map_studio.gif" width="100%" alt="9-Layer Semantic Map Editor and Nav2 KeepoutFilter"></a><br>
-      <strong>9-Layer Semantic Map Editor &amp; Nav2 (<code>v2.0.0</code>)</strong><br><sub>Browser map editor, ROS 2 <code>.pgm/.yaml</code> &amp; <code>.pcd</code> import, Nav2 <code>KeepoutFilter</code> export &amp; multi-floor A*</sub>
+      <a href="https://www.lllrobots.com/assets/github-media/vid_semantic_map_studio_1080p.mp4"><img src="https://www.lllrobots.com/assets/github-media/gif_semantic_map_studio.gif" width="100%" alt="Layered 3D Semantic Mapping and Spatial Navigation"></a><br>
+      <strong>Layered 3D Semantic Memory &amp; Navigation</strong><br><sub>Multi-floor semantic mapping, hazard geofences, and Nav2 keepout planning</sub>
     </td>
     <td align="center" width="50%">
-      <a href="https://www.lllrobots.com/assets/github-media/vid_as2w_oilfield_mission_1080p.mp4"><img src="https://www.lllrobots.com/assets/github-media/gif_as2w_oilfield_mission.gif" width="100%" alt="Unitree As2-W Oilfield Inspection Digital Twin"></a><br>
-      <strong>Industrial Quadruped Patrol (<code>v2.0.0</code> · As2-W / B2-Ex)</strong><br><sub>20 Hz patrol simulator, browser 2D mission console, thermal/gas alarm pause &amp; Nav2 <code>FollowWaypoints</code> export</sub>
+      <a href="https://www.lllrobots.com/assets/github-media/vid_as2w_oilfield_mission_1080p.mp4"><img src="https://www.lllrobots.com/assets/github-media/gif_as2w_oilfield_mission.gif" width="100%" alt="Autonomous Quadruped Industrial Inspection"></a><br>
+      <strong>Autonomous Industrial Patrol (As2-W / B2-Ex)</strong><br><sub>Oilfield &amp; substation inspection with thermal/gas fault handling and RTH</sub>
     </td>
   </tr>
 </table>
