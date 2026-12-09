@@ -12,12 +12,13 @@
 <p>
   <img src="https://img.shields.io/badge/Platforms-Unitree_G1_%7C_H2--X_%7C_R1_%7C_Go2_%7C_As2--W_%7C_B2--Ex-0F172A?style=flat-square" alt="Unitree Platforms">
   <img src="https://img.shields.io/badge/Flagship_Systems-2_Core_Architectures-2563EB?style=flat-square" alt="2 Core Architectures">
-  <img src="https://img.shields.io/badge/Open--Source_Utilities-10_Runnable_Repos_(433_Tests)-0D9488?style=flat-square" alt="10 Runnable Open-Source Utilities">
+  <img src="https://img.shields.io/badge/Open--Source_Utilities-10_Runnable_Repos_(436_Tests)-0D9488?style=flat-square" alt="10 Runnable Open-Source Utilities">
   <a href="https://github.com/guma-robots/guma-unitree-devkit/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0_%7C_MIT-475569?style=flat-square" alt="License"></a>
 </p>
 
 <p>
   <a href="#flagship-systems"><strong>Flagship Systems</strong></a> ·
+  <a href="#industrial-application-tracks"><strong>Industrial Tracks</strong></a> ·
   <a href="#multi-scenario-hardware-demonstrations"><strong>Hardware Demonstrations</strong></a> ·
   <a href="#supporting-open-source-utilities"><strong>Open-Source Utilities</strong></a> ·
   <a href="#hardware-safety-boundary"><strong>Safety</strong></a>
@@ -58,6 +59,20 @@ Our engineering research centers on two foundational embodied robotics systems b
 
 ---
 
+## Industrial Application Tracks
+
+Built atop `GUMA Robots Studio` (`L0–L6` semantic mapping, `3.4 mm` CAD prior alignment, 5-class virtual safety fences) and runnable mission templates in [`unitree-quadruped-inspection-mission`](https://github.com/guma-robots/unitree-quadruped-inspection-mission):
+
+| Application Track | Platforms | Engineering Focus | Runnable Template &amp; Architecture |
+| :--- | :--- | :--- | :--- |
+| **Oil &amp; Gas Inspection** | `B2-Ex` · `As2-W` | Zone-1 Ex eligibility gates, wellhead/dike patrol, 4-gas (`H2S/CH4/CO/O2`) &amp; thermal alarm pause, safe RTH | [`oilfield_b2_ex_mission.json`](https://github.com/guma-robots/unitree-quadruped-inspection-mission/blob/main/examples/oilfield_b2_ex_mission.json) · [System Note](https://www.lllrobots.com/en/solutions/oil-gas-inspection.html) |
+| **Quadruped Campus Logistics** | `B2` · `B2-W` · `As2-W` | Heavy payload (`40 kg` sustained on `B2`), stair/ramp negotiation, access-gate &amp; elevator interlocks, autonomous dock return | [`quadruped_logistics_campus.yaml`](https://github.com/guma-robots/unitree-quadruped-inspection-mission/blob/main/missions/quadruped_logistics_campus.yaml) · [System Note](https://www.lllrobots.com/en/solutions/quadruped-logistics.html) |
+| **Power Grid &amp; 500 kV Substation** | `B2` · `As2-W` | Dual-spectrum IR bushing thermography, SF6 breaker dial OCR, acoustic PD &amp; cable-tunnel patrol under rain/EMI | [`power_grid_substation_500kv.yaml`](https://github.com/guma-robots/unitree-quadruped-inspection-mission/blob/main/missions/power_grid_substation_500kv.yaml) · [System Note](https://www.lllrobots.com/en/solutions/power-grid-inspection.html) |
+
+> *Client-Site Confidentiality (NDA):* Due to energy, utility-grid, and industrial manufacturing site NDA obligations, confidential customer facility layouts and active production workstations are never disclosed publicly. Visual demonstrations use 1:1 digital-twin renders and non-confidential hardware verification runs.
+
+---
+
 ## Multi-Scenario Hardware Demonstrations
 
 > Click any preview below to view the full **1080p** physical-hardware / closed-loop recording.
@@ -89,7 +104,7 @@ Our engineering research centers on two foundational embodied robotics systems b
 
 ## Supporting Open-Source Utilities
 
-Alongside the two flagship system specifications above, we maintain **10 zero-dependency pure-Python `3.10+` open-source utilities** (**433 passing unit tests**) for everyday Unitree ROS 2, MuJoCo, SocketCAN, and SDK2 workflows:
+Alongside the two flagship system specifications above, we maintain **10 zero-dependency pure-Python `3.10+` open-source utilities** (**436 passing unit tests**) for everyday Unitree ROS 2, MuJoCo, SocketCAN, and SDK2 workflows:
 
 <details>
 <summary><strong>Expand all 10 runnable open-source utilities (<code>guma-unitree-devkit</code> + 9 standalone <code>v2.0.x</code> tools)</strong></summary>
@@ -100,7 +115,7 @@ Alongside the two flagship system specifications above, we maintain **10 zero-de
 | [`unitree-layered-semantic-map`](https://github.com/guma-robots/unitree-layered-semantic-map) | `v2.0.0` | Browser 9-layer semantic map editor, ROS 2 `.pgm/.yaml` &amp; `.pcd` importer, Nav2 `KeepoutFilter` + `FollowWaypoints` exporter &amp; multi-floor A* | `Apache-2.0` |
 | [`unitree-sonic-quest3-teleop`](https://github.com/guma-robots/unitree-sonic-quest3-teleop) | `v2.0.0` | Browser &amp; Meta Quest 3 WebXR console, 7-DoF DLS IK, MuJoCo 3.10/4.0 &amp; `rt/arm_sdk` backends, `0.90x` URDF limiter &amp; E-stop watchdog | `MIT` |
 | [`unitree-app-bridge-sdk`](https://github.com/guma-robots/unitree-app-bridge-sdk) | `v2.0.0` | Local HTTP + SSE + RFC 6455 WebSocket bridge (`unitree-bridge`) with HTML5 cockpit, 50 Hz sim &amp; `unitree_sdk2_python` backend | `Apache-2.0` |
-| [`unitree-quadruped-inspection-mission`](https://github.com/guma-robots/unitree-quadruped-inspection-mission) | `v2.0.0` | 20 Hz quadruped patrol simulator (`B2-Ex`/`As2-W`), browser 2D mission console, thermal/gas pause, RTH &amp; Nav2 YAML exporter | `Apache-2.0` |
+| [`unitree-quadruped-inspection-mission`](https://github.com/guma-robots/unitree-quadruped-inspection-mission) | `v2.0.0` | 20 Hz quadruped mission simulator (`B2`/`B2-Ex`/`As2-W`), oilfield + campus logistics + 500 kV grid YAML/JSON templates, thermal/gas pause, RTH &amp; Nav2 exporter | `Apache-2.0` |
 | [`unitree-sim2real-preflight-bench`](https://github.com/guma-robots/unitree-sim2real-preflight-bench) | `v2.0.0` | `cyclonedds-doctor` host NIC/MTU/UDP/XML diagnostics, ROS 2 Humble/Jazzy Docker generator &amp; Isaac Lab / MuJoCo / SDK2 Sim2Real checks | `Apache-2.0` |
 | [`unitree-box-carrying-bench`](https://github.com/guma-robots/unitree-box-carrying-bench) | `v2.0.0` | 50 Hz coupled ZMP + shoulder torque (`0.90x`) + friction-cone slip simulator, Canvas Studio, Monte-Carlo benchmarker &amp; MuJoCo MJCF exporter | `Apache-2.0` |
 | [`humanoid-motion-retarget-cluster`](https://github.com/guma-robots/humanoid-motion-retarget-cluster) | `v2.0.1` | Zero-dependency `.bvh` → Unitree G1 / H2-X retargeting CLI, native `.npz` export &amp; browser 3D skeleton + `0.90x` heatmap viewer | `Apache-2.0` |
