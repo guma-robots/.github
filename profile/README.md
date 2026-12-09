@@ -11,8 +11,8 @@
 
 <p>
   <img src="https://img.shields.io/badge/Platforms-Unitree_G1_%7C_H2--X_%7C_R1_%7C_Go2_%7C_As2--W_%7C_B2--Ex-0F172A?style=flat-square" alt="Unitree Platforms">
-  <img src="https://img.shields.io/badge/Flagship_Systems-2_Core_Architectures-2563EB?style=flat-square" alt="2 Core Architectures">
-  <img src="https://img.shields.io/badge/Open--Source_Utilities-10_Runnable_Repos_(436_Tests)-0D9488?style=flat-square" alt="10 Runnable Open-Source Utilities">
+  <img src="https://img.shields.io/badge/Flagship_Systems-2_Core_Architectures_%2B_Open_CLIs-2563EB?style=flat-square" alt="2 Core Architectures + Open CLIs">
+  <img src="https://img.shields.io/badge/Verified_Tests-472_Passing_(0_Deps)-0D9488?style=flat-square" alt="472 Passing Tests (0 External Dependencies)">
   <a href="https://github.com/guma-robots/guma-unitree-devkit/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0_%7C_MIT-475569?style=flat-square" alt="License"></a>
 </p>
 
@@ -23,6 +23,21 @@
   <a href="#supporting-open-source-utilities"><strong>Open-Source Utilities</strong></a> ·
   <a href="#hardware-safety-boundary"><strong>Safety</strong></a>
 </p>
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/guma-robots/guma-robots-studio"><img src="https://www.lllrobots.com/assets/github-media/gif_guma_robots_studio_zero_teleop.gif" width="100%" alt="GUMA Robots Studio Zero-Teleop Brain and L0-L6 Spatial Memory"></a><br>
+      <strong>Zero-Teleop Brain &times; L0–L6 Spatial Memory</strong><br>
+      <sub><a href="https://github.com/guma-robots/guma-robots-studio"><code>guma-robots-studio</code></a> · <a href="https://github.com/guma-robots/guma-robots-studio/blob/main/tools/validate_semantic_map.py"><code>validate_semantic_map.py</code></a> (18 tests)</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/guma-robots/guma-motion-studio"><img src="https://www.lllrobots.com/assets/github-media/gif_guma_motion_studio_orchestration.gif" width="100%" alt="GUMA Motion Studio Multi-Scene Orchestration and 50 Hz SONIC Anti-Jitter"></a><br>
+      <strong>Multi-Scene Orchestration &times; 50 Hz SONIC Anti-Jitter</strong><br>
+      <sub><a href="https://github.com/guma-robots/guma-motion-studio"><code>guma-motion-studio</code></a> · <a href="https://github.com/guma-robots/guma-motion-studio/blob/main/tools/audit_seam_continuity.py"><code>audit_seam_continuity.py</code></a> (18 tests)</sub>
+    </td>
+  </tr>
+</table>
 
 </div>
 
@@ -41,7 +56,8 @@ Our engineering research centers on two foundational embodied robotics systems b
       <ul>
         <li><strong>Full-HRI Natural Trigger (Zero Teleop)</strong>: Natural language (10+ languages, full-duplex barge-in) and multimodal intent dispatch <strong>30+ modular Studio skills</strong> via fail-closed deterministic Skill-DAGs — eliminating 1-to-1 joystick operators.</li>
         <li><strong>Autonomous Spatial Exploration &amp; L0–L6 Memory</strong>: Frontier exploration, LiDAR SLAM + CAD/PDF prior alignment (<code>3.4 mm</code> residual), multi-floor semantic world model, and fleet-wide map sync.</li>
-        <li><strong>Status</strong>: Public architecture spec, 32-skill matrix &amp; hardware demos live; benchmark suite <em>Coming Soon</em>.</li>
+        <li><strong>Runnable Open CLI (<code>0</code> Deps · 18 Tests)</strong>: <a href="https://github.com/guma-robots/guma-robots-studio/blob/main/tools/validate_semantic_map.py"><code>tools/validate_semantic_map.py</code></a> validates <code>guma_l0_l6_semantic_map/1.0</code> geofences/topology and exports an interactive 2D/2.5D HTML5 visualizer.</li>
+        <li><strong>Status</strong>: Public architecture spec, 32-skill matrix, open CLI &amp; hardware demos live; full runtime <em>Coming Soon</em>.</li>
       </ul>
     </td>
     <td width="50%" valign="top">
@@ -52,6 +68,7 @@ Our engineering research centers on two foundational embodied robotics systems b
         <li><strong>7-Format Multi-Scenario Orchestrator (<code>perf_program/v1</code>)</strong>: Sparring, narrative stage drama, interactive theater, martial arts, dialogue &amp; synchronized <code>1–12×</code> Unitree G1 fleets atop <strong>140,966</strong> clips / <strong>57,321</strong> tempo-audited phrases.</li>
         <li><strong>Deterministic Seam Contract &amp; MotionBricks M1</strong>: Two-pass transition graph + resident GPU neural bridge (<code>~19 ms/seam</code>) + planner auto-repair loop.</li>
         <li><strong>50 Hz Closed-Loop Physics Anti-Jitter Gate</strong>: Mandatory MuJoCo / SONIC v1.1 pass enforcing foot-ground, <code>ArmGuard</code>, <code>&gt;= 0.45 m</code> spacing, <code>&gt;= 0.55 m</code> pelvis, and <code>&gt;= 60°/0.3 s</code> damping.</li>
+        <li><strong>Runnable Open CLI (<code>0</code> Deps · 18 Tests)</strong>: <a href="https://github.com/guma-robots/guma-motion-studio/blob/main/tools/audit_seam_continuity.py"><code>tools/audit_seam_continuity.py</code></a> audits <code>perf_program/v1</code> seams, 3rd-derivative jerk RMS, and multi-robot clearances.</li>
       </ul>
     </td>
   </tr>
@@ -104,7 +121,7 @@ Built atop `GUMA Robots Studio` (`L0–L6` semantic mapping, `3.4 mm` CAD prior 
 
 ## Supporting Open-Source Utilities
 
-Alongside the two flagship system specifications above, we maintain **10 zero-dependency pure-Python `3.10+` open-source utilities** (**436 passing unit tests**) for everyday Unitree ROS 2, MuJoCo, SocketCAN, and SDK2 workflows:
+Alongside the two flagship system specifications and their zero-dependency open-standard CLIs (`validate_semantic_map.py` + `audit_seam_continuity.py`, 36 tests), we maintain **10 zero-dependency pure-Python `3.10+` open-source utilities** (**436** utility tests — **472 total passing tests** org-wide) for everyday Unitree ROS 2, MuJoCo, SocketCAN, and SDK2 workflows:
 
 <details>
 <summary><strong>Expand all 10 runnable open-source utilities (<code>guma-unitree-devkit</code> + 9 standalone <code>v2.0.x</code> tools)</strong></summary>
