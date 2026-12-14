@@ -24,6 +24,11 @@
   <a href="#hardware-safety-boundary"><strong>Safety</strong></a>
 </p>
 
+<p>
+  <a href="https://github.com/guma-robots/awesome-unitree-robotics"><strong>📚 Featured Resource Index: Awesome Unitree Robotics (80+ Verified SDKs, WBC, Teleop, SLAM &amp; Papers)</strong></a>
+  &nbsp;·&nbsp; <a href="https://github.com/guma-robots/awesome-unitree-robotics/blob/main/README_zh.md">中文导航</a>
+</p>
+
 <table>
   <tr>
     <td align="center" width="50%">
