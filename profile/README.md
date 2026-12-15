@@ -1,45 +1,47 @@
 <div align="center">
 
 <h1>GUMA Robots</h1>
-<h3>Embodied Autonomy, Zero-Teleop Spatial Exploration, and Physics-Consistent Whole-Body Systems</h3>
+<h3>Embodied Autonomy, Zero-Teleop Spatial Exploration, Physics-Consistent Whole-Body Systems &amp; Episode DAQ Tooling</h3>
 
 <p>
   <strong>🌎 English</strong> |
   <a href="https://github.com/guma-robots/guma-robots-studio/blob/main/README_zh.md">🇨🇳 简体中文 (Robots Studio)</a> ·
-  <a href="https://github.com/guma-robots/guma-motion-studio/blob/main/README_zh.md">🇨🇳 简体中文 (Motion Studio)</a>
+  <a href="https://github.com/guma-robots/guma-motion-studio/blob/main/README_zh.md">🇨🇳 简体中文 (Motion Studio)</a> ·
+  <a href="https://github.com/guma-robots/humanoid-daq-audit/blob/main/README_zh.md">🇨🇳 简体中文 (DAQ Audit)</a>
 </p>
 
 <p>
   <img src="https://img.shields.io/badge/Platforms-Unitree_G1_%7C_H2--X_%7C_R1_%7C_Go2_%7C_As2--W_%7C_B2--Ex-0F172A?style=flat-square" alt="Unitree Platforms">
-  <img src="https://img.shields.io/badge/Flagship_Systems-2_Core_Architectures_%2B_Open_CLIs-2563EB?style=flat-square" alt="2 Core Architectures + Open CLIs">
-  <img src="https://img.shields.io/badge/Verified_Tests-472_Passing_(0_Deps)-0D9488?style=flat-square" alt="472 Passing Tests (0 External Dependencies)">
+  <img src="https://img.shields.io/badge/Systems-Robots_Studio_%7C_Motion_Studio_%7C_DAQ_Center-2563EB?style=flat-square" alt="Robots Studio | Motion Studio | DAQ Center">
+  <img src="https://img.shields.io/badge/Open--Source_Tools-11_Runnable_Repos-0D9488?style=flat-square" alt="11 Runnable Open-Source Repositories">
+  <a href="https://huggingface.co/datasets/zbr/unitree-sim2real-preflight-bench"><img src="https://img.shields.io/badge/Hugging_Face-Sim2Real_Preflight_Bench-F59E0B?style=flat-square" alt="Hugging Face Dataset"></a>
   <a href="https://github.com/guma-robots/guma-unitree-devkit/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0_%7C_MIT-475569?style=flat-square" alt="License"></a>
 </p>
 
 <p>
-  <a href="#flagship-systems"><strong>Flagship Systems</strong></a> ·
+  <a href="#flagship-systems--online-workbenches"><strong>Flagship Systems</strong></a> ·
   <a href="#industrial-application-tracks"><strong>Industrial Tracks</strong></a> ·
-  <a href="#multi-scenario-hardware-demonstrations"><strong>Hardware Demonstrations</strong></a> ·
-  <a href="#supporting-open-source-utilities"><strong>Open-Source Utilities</strong></a> ·
+  <a href="#multi-scenario-hardware-demonstrations"><strong>Hardware Demos</strong></a> ·
+  <a href="#open-source-utilities--benchmarks"><strong>Open-Source Tools</strong></a> ·
   <a href="#hardware-safety-boundary"><strong>Safety</strong></a>
 </p>
 
 <p>
-  <a href="https://github.com/guma-robots/awesome-unitree-robotics"><strong>📚 Featured Resource Index: Awesome Unitree Robotics (80+ Verified SDKs, WBC, Teleop, SLAM &amp; Papers)</strong></a>
+  <a href="https://github.com/guma-robots/awesome-unitree-robotics"><strong>📚 Awesome Unitree Robotics (v1.1.0 · 119 Verified SDKs, WBC, DAQ, 48-Pt Inspection &amp; Papers)</strong></a>
   &nbsp;·&nbsp; <a href="https://github.com/guma-robots/awesome-unitree-robotics/blob/main/README_zh.md">中文导航</a>
 </p>
 
 <table>
   <tr>
     <td align="center" width="50%">
-      <a href="https://github.com/guma-robots/guma-robots-studio"><img src="https://www.lllrobots.com/assets/github-media/gif_guma_robots_studio_zero_teleop.gif" width="100%" alt="GUMA Robots Studio Zero-Teleop Brain and L0-L6 Spatial Memory"></a><br>
-      <strong>Zero-Teleop Brain &times; L0–L6 Spatial Memory</strong><br>
-      <sub><a href="https://github.com/guma-robots/guma-robots-studio"><code>guma-robots-studio</code></a> · <a href="https://github.com/guma-robots/guma-robots-studio/blob/main/tools/validate_semantic_map.py"><code>validate_semantic_map.py</code></a> (18 tests)</sub>
+      <a href="https://github.com/guma-robots/guma-robots-studio"><img src="https://www.lllrobots.com/assets/github-media/gif_guma_robots_studio_zero_teleop.gif" width="100%" alt="Robots Studio Zero-Teleop Brain and L0-L6 Spatial Memory"></a><br>
+      <strong>Robots Studio · Zero-Teleop Brain &times; L0–L6 Memory</strong><br>
+      <sub><a href="https://www.lllrobots.com/studio-demo/">Live 3D Sandbox (<code>/studio-demo/</code>)</a> · <a href="https://github.com/guma-robots/guma-robots-studio/blob/main/tools/validate_semantic_map.py"><code>validate_semantic_map.py</code></a> (18 tests)</sub>
     </td>
     <td align="center" width="50%">
-      <a href="https://github.com/guma-robots/guma-motion-studio"><img src="https://www.lllrobots.com/assets/github-media/gif_guma_motion_studio_orchestration.gif" width="100%" alt="GUMA Motion Studio Multi-Scene Orchestration and 50 Hz SONIC Anti-Jitter"></a><br>
-      <strong>Multi-Scene Orchestration &times; 50 Hz SONIC Anti-Jitter</strong><br>
-      <sub><a href="https://github.com/guma-robots/guma-motion-studio"><code>guma-motion-studio</code></a> · <a href="https://github.com/guma-robots/guma-motion-studio/blob/main/tools/audit_seam_continuity.py"><code>audit_seam_continuity.py</code></a> (18 tests)</sub>
+      <a href="https://github.com/guma-robots/guma-motion-studio"><img src="https://www.lllrobots.com/assets/github-media/gif_guma_motion_studio_orchestration.gif" width="100%" alt="Motion Studio Multi-Scene Orchestration and 50 Hz Closed-Loop Stabilization"></a><br>
+      <strong>Motion Studio · 8-Scene Orchestration &times; 50 Hz Stabilization</strong><br>
+      <sub><a href="https://www.lllrobots.com/motion-demo/">Live 3D Console (<code>/motion-demo/</code>)</a> · <a href="https://github.com/guma-robots/guma-motion-studio/blob/main/tools/audit_seam_continuity.py"><code>audit_seam_continuity.py</code></a> (18 tests)</sub>
     </td>
   </tr>
 </table>
@@ -48,48 +50,51 @@
 
 ---
 
-## Flagship Systems
+## Flagship Systems & Online Workbenches
 
-Our engineering research centers on two foundational embodied robotics systems built for physical humanoid and quadruped fleets:
+Our engineering stack centers on three zero-login interactive workbenches — **[Robots Studio](https://www.lllrobots.com/studio-demo/)**, **[Motion Studio](https://www.lllrobots.com/motion-demo/)**, and **[DAQ Center](https://www.lllrobots.com/daq-demo/)** — paired with open interface specifications and zero-dependency Python tools:
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>1. <a href="https://github.com/guma-robots/guma-robots-studio"><code>guma-robots-studio</code></a></h3>
+      <h3>1. <a href="https://github.com/guma-robots/guma-robots-studio"><code>Robots Studio</code> (<code>guma-robots-studio</code>)</a></h3>
       <p><strong>Zero-Teleop Embodied Brain, Autonomous Spatial Exploration &amp; Full-HRI Skill Bus</strong></p>
-      <a href="https://github.com/guma-robots/guma-robots-studio"><img src="https://www.lllrobots.com/assets/github-media/arch_guma_robots_studio_paper.png" width="100%" alt="GUMA Robots Studio Architecture"></a>
+      <a href="https://github.com/guma-robots/guma-robots-studio"><img src="https://www.lllrobots.com/assets/github-media/arch_guma_robots_studio_paper.png" width="100%" alt="Robots Studio Architecture"></a>
       <ul>
-        <li><strong>Full-HRI Natural Trigger (Zero Teleop)</strong>: Natural language (10+ languages, full-duplex barge-in) and multimodal intent dispatch <strong>30+ modular Studio skills</strong> via fail-closed deterministic Skill-DAGs — eliminating 1-to-1 joystick operators.</li>
+        <li><strong>Full-HRI Natural Trigger (Zero Teleop)</strong>: Natural language (10+ languages, full-duplex barge-in) and multimodal intent dispatch <strong>32 modular Studio skills</strong> via fail-closed deterministic Skill-DAGs.</li>
         <li><strong>Autonomous Spatial Exploration &amp; L0–L6 Memory</strong>: Frontier exploration, LiDAR SLAM + CAD/PDF prior alignment (<code>3.4 mm</code> residual), multi-floor semantic world model, and fleet-wide map sync.</li>
         <li><strong>Runnable Open CLI (<code>0</code> Deps · 18 Tests)</strong>: <a href="https://github.com/guma-robots/guma-robots-studio/blob/main/tools/validate_semantic_map.py"><code>tools/validate_semantic_map.py</code></a> validates <code>guma_l0_l6_semantic_map/1.0</code> geofences/topology and exports an interactive 2D/2.5D HTML5 visualizer.</li>
-        <li><strong>Status</strong>: Public architecture spec, 32-skill matrix, open CLI &amp; hardware demos live; full runtime <em>Coming Soon</em>.</li>
+        <li><strong>Live Sandbox</strong>: <a href="https://www.lllrobots.com/studio-demo/"><code>https://www.lllrobots.com/studio-demo/</code></a> (zero login required).</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>2. <a href="https://github.com/guma-robots/guma-motion-studio"><code>guma-motion-studio</code></a></h3>
-      <p><strong>Multi-Scenario Whole-Body Orchestration, Neural Seam Stitching &amp; 50 Hz Physics Anti-Jitter</strong></p>
-      <a href="https://github.com/guma-robots/guma-motion-studio"><img src="https://www.lllrobots.com/assets/github-media/arch_guma_motion_studio_paper.png" width="100%" alt="GUMA Motion Studio Architecture"></a>
+      <h3>2. <a href="https://github.com/guma-robots/guma-motion-studio"><code>Motion Studio</code> (<code>guma-motion-studio</code>)</a></h3>
+      <p><strong>Multi-Scenario Whole-Body Orchestration, Neural Seam Stitching &amp; 50 Hz Physics Stabilization</strong></p>
+      <a href="https://github.com/guma-robots/guma-motion-studio"><img src="https://www.lllrobots.com/assets/github-media/arch_guma_motion_studio_paper.png" width="100%" alt="Motion Studio Architecture"></a>
       <ul>
-        <li><strong>7-Format Multi-Scenario Orchestrator (<code>perf_program/v1</code>)</strong>: Sparring, narrative stage drama, interactive theater, martial arts, dialogue &amp; synchronized <code>1–12×</code> Unitree G1 fleets atop <strong>140,966</strong> clips / <strong>57,321</strong> tempo-audited phrases.</li>
-        <li><strong>Deterministic Seam Contract &amp; MotionBricks M1</strong>: Two-pass transition graph + resident GPU neural bridge (<code>~19 ms/seam</code>) + planner auto-repair loop.</li>
-        <li><strong>50 Hz Closed-Loop Physics Anti-Jitter Gate</strong>: Mandatory MuJoCo / SONIC v1.1 pass enforcing foot-ground, <code>ArmGuard</code>, <code>&gt;= 0.45 m</code> spacing, <code>&gt;= 0.55 m</code> pelvis, and <code>&gt;= 60°/0.3 s</code> damping.</li>
-        <li><strong>Runnable Open CLI (<code>0</code> Deps · 18 Tests)</strong>: <a href="https://github.com/guma-robots/guma-motion-studio/blob/main/tools/audit_seam_continuity.py"><code>tools/audit_seam_continuity.py</code></a> audits <code>perf_program/v1</code> seams, 3rd-derivative jerk RMS, and multi-robot clearances.</li>
+        <li><strong>Multi-Scenario Orchestrator (<code>perf_program/v1</code>)</strong>: Sparring, narrative stage drama, interactive theater, martial arts, dialogue &amp; synchronized <code>1–12×</code> Unitree G1 fleets atop <strong>140,966</strong> clips / <strong>57,321</strong> tempo-audited phrases.</li>
+        <li><strong>Deterministic Seam Contract</strong>: Two-pass transition graph + neural seam bridge (<code>~19 ms/seam</code>) + planner auto-repair loop.</li>
+        <li><strong>50 Hz Closed-Loop Physics Stabilization</strong>: Mandatory MuJoCo closed-loop pass enforcing foot-ground, <code>ArmGuard</code>, <code>&gt;= 0.45 m</code> spacing, <code>&gt;= 0.55 m</code> pelvis, and <code>&gt;= 60°/0.3 s</code> damping.</li>
+        <li><strong>Live Console &amp; Open CLI</strong>: <a href="https://www.lllrobots.com/motion-demo/"><code>https://www.lllrobots.com/motion-demo/</code></a> · <a href="https://github.com/guma-robots/guma-motion-studio/blob/main/tools/audit_seam_continuity.py"><code>audit_seam_continuity.py</code></a> (18 tests).</li>
       </ul>
     </td>
   </tr>
 </table>
 
+> **3. `DAQ Center` & Open Episode QA (`humanoid-daq-audit`)**: Inspect teleoperation streams and validate Unitree G1 / H1-2 / Go2 / LeRobot / Isaac Lab trajectories for frame drops, joint velocity spikes, multi-camera timestamp drift, and tactile force anomalies via **[`humanoid-daq-audit`](https://github.com/guma-robots/humanoid-daq-audit)** (`MIT`) and the zero-login **[DAQ Center Workbench (`https://www.lllrobots.com/daq-demo/`)](https://www.lllrobots.com/daq-demo/)**.
+
 ---
 
-## Industrial Application Tracks
+## Industrial Application Tracks & Hardware Ecosystem
 
-Built atop `GUMA Robots Studio` (`L0–L6` semantic mapping, `3.4 mm` CAD prior alignment, 5-class virtual safety fences) and runnable mission templates in [`unitree-quadruped-inspection-mission`](https://github.com/guma-robots/unitree-quadruped-inspection-mission):
+Built atop `Robots Studio` (`L0–L6` semantic mapping, `3.4 mm` CAD prior alignment, 5-class virtual safety fences) and runnable mission templates in [`unitree-quadruped-inspection-mission`](https://github.com/guma-robots/unitree-quadruped-inspection-mission):
 
 | Application Track | Platforms | Engineering Focus | Runnable Template &amp; Architecture |
 | :--- | :--- | :--- | :--- |
 | **Oil &amp; Gas Inspection** | `B2-Ex` · `As2-W` | Zone-1 Ex eligibility gates, wellhead/dike patrol, 4-gas (`H2S/CH4/CO/O2`) &amp; thermal alarm pause, safe RTH | [`oilfield_b2_ex_mission.json`](https://github.com/guma-robots/unitree-quadruped-inspection-mission/blob/main/examples/oilfield_b2_ex_mission.json) · [System Note](https://www.lllrobots.com/en/solutions/oil-gas-inspection.html) |
 | **Quadruped Campus Logistics** | `B2` · `B2-W` · `As2-W` | Heavy payload (`40 kg` sustained on `B2`), stair/ramp negotiation, access-gate &amp; elevator interlocks, autonomous dock return | [`quadruped_logistics_campus.yaml`](https://github.com/guma-robots/unitree-quadruped-inspection-mission/blob/main/missions/quadruped_logistics_campus.yaml) · [System Note](https://www.lllrobots.com/en/solutions/quadruped-logistics.html) |
 | **Power Grid &amp; 500 kV Substation** | `B2` · `As2-W` | Dual-spectrum IR bushing thermography, SF6 breaker dial OCR, acoustic PD &amp; cable-tunnel patrol under rain/EMI | [`power_grid_substation_500kv.yaml`](https://github.com/guma-robots/unitree-quadruped-inspection-mission/blob/main/missions/power_grid_substation_500kv.yaml) · [System Note](https://www.lllrobots.com/en/solutions/power-grid-inspection.html) |
+| **Hardware Procurement &amp; 48-Pt Used Inspection** | `G1` · `H2` · `Go2` · `B2` | 48-point pre-owned Unitree inspection benchmarks, spare parts, and open Sim2Real preflight dataset | [GoomRobot](https://goomrobot.com/) · [Robsbao](https://robsbao.com/) · [HF Dataset](https://huggingface.co/datasets/zbr/unitree-sim2real-preflight-bench) |
 
 > *Client-Site Confidentiality (NDA):* Due to energy, utility-grid, and industrial manufacturing site NDA obligations, confidential customer facility layouts and active production workstations are never disclosed publicly. Visual demonstrations use 1:1 digital-twin renders and non-confidential hardware verification runs.
 
@@ -106,8 +111,8 @@ Built atop `GUMA Robots Studio` (`L0–L6` semantic mapping, `3.4 mm` CAD prior 
       <strong>Dynamic Whole-Body Balance &amp; Sparring (Unitree G1)</strong><br><sub>High-impulse dual-humanoid disturbance recovery and upper-limb envelope protection</sub>
     </td>
     <td align="center" width="50%">
-      <a href="https://www.lllrobots.com/assets/github-media/vid_motion_studio_retarget_1080p.mp4"><img src="https://www.lllrobots.com/assets/github-media/gif_motion_studio_retarget.gif" width="100%" alt="50 Hz Video-to-Motion Retargeting and Anti-Jitter"></a><br>
-      <strong>50 Hz Retargeting &amp; Physics Anti-Jitter (Unitree G1)</strong><br><sub>Monocular motion capture → 29-DoF retargeting → closed-loop physics verification</sub>
+      <a href="https://www.lllrobots.com/assets/github-media/vid_motion_studio_retarget_1080p.mp4"><img src="https://www.lllrobots.com/assets/github-media/gif_motion_studio_retarget.gif" width="100%" alt="50 Hz Video-to-Motion Retargeting and Stabilization"></a><br>
+      <strong>50 Hz Retargeting &amp; Physics Stabilization (Unitree G1)</strong><br><sub>Monocular motion capture → 29-DoF retargeting → closed-loop physics verification</sub>
     </td>
   </tr>
   <tr>
@@ -124,21 +129,23 @@ Built atop `GUMA Robots Studio` (`L0–L6` semantic mapping, `3.4 mm` CAD prior 
 
 ---
 
-## Supporting Open-Source Utilities
+## Open-Source Utilities & Benchmarks
 
-Alongside the two flagship system specifications and their zero-dependency open-standard CLIs (`validate_semantic_map.py` + `audit_seam_continuity.py`, 36 tests), we maintain **10 zero-dependency pure-Python `3.10+` open-source utilities** (**436** utility tests — **472 total passing tests** org-wide) for everyday Unitree ROS 2, MuJoCo, SocketCAN, and SDK2 workflows:
+Alongside our flagship specifications and open-standard CLIs (`validate_semantic_map.py` + `audit_seam_continuity.py`), we maintain **zero-dependency pure-Python `3.10+` open-source tools** and datasets for Unitree ROS 2, LeRobot, MuJoCo, SocketCAN, and SDK2 workflows:
 
 <details>
-<summary><strong>Expand all 10 runnable open-source utilities (<code>guma-unitree-devkit</code> + 9 standalone <code>v2.0.x</code> tools)</strong></summary>
+<summary><strong>Expand all open-source tools, index &amp; Hugging Face benchmark dataset</strong></summary>
 
-| Repository | Version | Focus | License |
+| Repository / Dataset | Version | Focus | License |
 | :--- | :---: | :--- | :---: |
-| [`guma-unitree-devkit`](https://github.com/guma-robots/guma-unitree-devkit) | `v1.3.0` | Unified `guma` CLI, ROS 2 Humble + CycloneDDS Docker recipe, MuJoCo G1 guard &amp; `unitree_sdk2_python` state monitor | `Apache-2.0` |
-| [`unitree-layered-semantic-map`](https://github.com/guma-robots/unitree-layered-semantic-map) | `v2.0.0` | Browser 9-layer semantic map editor, ROS 2 `.pgm/.yaml` &amp; `.pcd` importer, Nav2 `KeepoutFilter` + `FollowWaypoints` exporter &amp; multi-floor A* | `Apache-2.0` |
-| [`unitree-sonic-quest3-teleop`](https://github.com/guma-robots/unitree-sonic-quest3-teleop) | `v2.0.0` | Browser &amp; Meta Quest 3 WebXR console, 7-DoF DLS IK, MuJoCo 3.10/4.0 &amp; `rt/arm_sdk` backends, `0.90x` URDF limiter &amp; E-stop watchdog | `MIT` |
-| [`unitree-app-bridge-sdk`](https://github.com/guma-robots/unitree-app-bridge-sdk) | `v2.0.0` | Local HTTP + SSE + RFC 6455 WebSocket bridge (`unitree-bridge`) with HTML5 cockpit, 50 Hz sim &amp; `unitree_sdk2_python` backend | `Apache-2.0` |
-| [`unitree-quadruped-inspection-mission`](https://github.com/guma-robots/unitree-quadruped-inspection-mission) | `v2.0.0` | 20 Hz quadruped mission simulator (`B2`/`B2-Ex`/`As2-W`), oilfield + campus logistics + 500 kV grid YAML/JSON templates, thermal/gas pause, RTH &amp; Nav2 exporter | `Apache-2.0` |
+| [`humanoid-daq-audit`](https://github.com/guma-robots/humanoid-daq-audit) | `v1.0.0` | Zero-dependency episode QA auditor for Unitree G1/H1-2/Go2, LeRobot &amp; Isaac Lab (frame drops, joint spikes, sync drift, tactile anomalies &amp; HTML5 SVG reports) | `MIT` |
+| [`awesome-unitree-robotics`](https://github.com/guma-robots/awesome-unitree-robotics) | `v1.1.0` | Curated daily-verified index of 95 Unitree SDK/WBC/Teleop/SLAM/VLA repos, 20 arXiv papers &amp; 48-pt hardware inspection links | `Apache-2.0` |
+| [`guma-unitree-devkit`](https://github.com/guma-robots/guma-unitree-devkit) | `v1.4.0` | Unified `guma` CLI, ROS 2 Humble + CycloneDDS Docker recipe, MuJoCo G1 guard &amp; `unitree_sdk2_python` state monitor | `Apache-2.0` |
 | [`unitree-sim2real-preflight-bench`](https://github.com/guma-robots/unitree-sim2real-preflight-bench) | `v2.0.0` | `cyclonedds-doctor` host NIC/MTU/UDP/XML diagnostics, ROS 2 Humble/Jazzy Docker generator &amp; Isaac Lab / MuJoCo / SDK2 Sim2Real checks | `Apache-2.0` |
+| [`zbr/unitree-sim2real-preflight-bench`](https://huggingface.co/datasets/zbr/unitree-sim2real-preflight-bench) | `HF` | Open Hugging Face benchmark dataset for Unitree Sim2Real kinematic &amp; network preflight checks | `Apache-2.0` |
+| [`unitree-layered-semantic-map`](https://github.com/guma-robots/unitree-layered-semantic-map) | `v2.0.0` | Browser 9-layer semantic map editor, ROS 2 `.pgm/.yaml` &amp; `.pcd` importer, Nav2 `KeepoutFilter` + `FollowWaypoints` exporter &amp; multi-floor A* | `Apache-2.0` |
+| [`unitree-app-bridge-sdk`](https://github.com/guma-robots/unitree-app-bridge-sdk) | `v2.0.0` | Local HTTP + SSE + RFC 6455 WebSocket bridge (`unitree-bridge`) with HTML5 cockpit, 50 Hz sim &amp; `unitree_sdk2_python` backend | `Apache-2.0` |
+| [`unitree-quadruped-inspection-mission`](https://github.com/guma-robots/unitree-quadruped-inspection-mission) | `v2.0.0` | 20 Hz quadruped patrol simulator (`B2`/`B2-Ex`/`As2-W`), oilfield + campus logistics + 500 kV grid YAML/JSON templates, thermal/gas pause, RTH &amp; Nav2 exporter | `Apache-2.0` |
 | [`unitree-box-carrying-bench`](https://github.com/guma-robots/unitree-box-carrying-bench) | `v2.0.0` | 50 Hz coupled ZMP + shoulder torque (`0.90x`) + friction-cone slip simulator, Canvas Studio, Monte-Carlo benchmarker &amp; MuJoCo MJCF exporter | `Apache-2.0` |
 | [`humanoid-motion-retarget-cluster`](https://github.com/guma-robots/humanoid-motion-retarget-cluster) | `v2.0.1` | Zero-dependency `.bvh` → Unitree G1 / H2-X retargeting CLI, native `.npz` export &amp; browser 3D skeleton + `0.90x` heatmap viewer | `Apache-2.0` |
 | [`unitree-embodied-brain-v1`](https://github.com/guma-robots/unitree-embodied-brain-v1) | `v2.0.0` | Deterministic zero-key Skill-DAG planner + optional Ollama / OpenAI-compat backends, per-robot hard safety gates &amp; browser audit console | `AGPL-3.0` |
@@ -150,7 +157,7 @@ Alongside the two flagship system specifications and their zero-dependency open-
 
 ## Hardware Safety Boundary
 
-- Open-source utilities run strictly offline or on local loopback without actuating physical motors unless explicitly connected by the operator. Always validate policies in `unitree_mujoco`, use a load-rated overhead gantry for humanoids, and keep a wired hardware emergency stop within reach during live runs.
+- Open-source utilities run strictly offline or on local loopback without actuating physical motors unless explicitly connected by the operator. Always validate policies in `unitree_mujoco` or Isaac Lab, use a load-rated overhead gantry for humanoids, and keep a wired hardware emergency stop within reach during live runs.
 - Verify Unitree EDU SDK2 eligibility before secondary development (`As2 AIR/PRO` do not expose SDK2) and confirm hazardous-area compliance (e.g., `Ex db mb IIB T4 Gb` for `Unitree B2-Ex`) before industrial deployment.
 - Dynamic multi-robot orchestration is scoped strictly to **Unitree G1 (29-DoF)**; **Unitree H2 / H2-X** is scoped to bipedal research, static showcase, and custom SDK integration.
 
@@ -159,4 +166,4 @@ Alongside the two flagship system specifications and their zero-dependency open-
 ## License & Maintainer
 
 Open-source repositories are licensed under **Apache-2.0**, **MIT**, or **AGPL-3.0** (see each repository's `LICENSE`).  
-Maintained by [GUMA Robots](https://www.lllrobots.com/).
+Maintained by [GUMA Robots](https://www.lllrobots.com/) · [GoomRobot](https://goomrobot.com/) · [Robsbao](https://robsbao.com/).

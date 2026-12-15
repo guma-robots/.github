@@ -6,7 +6,7 @@ This `.github` repository hosts organization-level profile documentation, securi
 
 Each repository under `github.com/guma-robots` is governed by its own open-source license file covering all code, schemas, documentation, tests, and original SVG diagrams (`docs/*.svg`) in that repository:
 
-- [`unitree-sonic-quest3-teleop`](https://github.com/guma-robots/unitree-sonic-quest3-teleop): **MIT License** (commercial use included)
+- [`humanoid-daq-audit`](https://github.com/guma-robots/humanoid-daq-audit): **MIT License** (commercial use included)
 - [`unitree-layered-semantic-map`](https://github.com/guma-robots/unitree-layered-semantic-map): **Apache License 2.0** (commercial use included)
 - [`humanoid-motion-retarget-cluster`](https://github.com/guma-robots/humanoid-motion-retarget-cluster): **Apache License 2.0** (commercial use included)
 - [`unitree-embodied-brain-v1`](https://github.com/guma-robots/unitree-embodied-brain-v1): **GNU AGPL-3.0** + optional separate written commercial license for closed-source commercial integrations
@@ -18,8 +18,8 @@ Each repository under `github.com/guma-robots` is governed by its own open-sourc
 
 Separately from the open-source repositories above, **GUMA Robots** (Shanghai) offers proprietary commercial software, engineering support, and complete Unitree robot supply under approved written terms:
 
-- **GUMA Robots Studio** (`Pro` / `Enterprise`): Commercial fleet console, multi-session mapping workflows, captured CAD/PDF alignment tools (`3.4 mm` residual in recorded console demo), and 6 electronic geofence tools shown in recorded demos.
-- **GUMA Motion Studio** (`Pro` / `Enterprise`): Commercial 7-mode performance console backed by **140,966 indexed library entries (with 140,946 simulation-screened in our multi-speed workflow)** (`0.8x / 1.0x / 1.25x`; physical floor rehearsal mandatory prior to live stage events).
+- **Robots Studio** (`Pro` / `Enterprise`): Commercial fleet console, multi-session mapping workflows, captured CAD/PDF alignment tools (`3.4 mm` residual in recorded console demo), and 6 electronic geofence tools shown in recorded demos.
+- **Motion Studio** (`Pro` / `Enterprise`): Commercial 7-mode performance console backed by **140,966 indexed library entries (with 140,946 simulation-screened in our multi-speed workflow)** (`0.8x / 1.0x / 1.25x`; physical floor rehearsal mandatory prior to live stage events).
 - **Unitree Complete-Robot Orders**: Written quotes within 1 business day (EXW / FOB / DDP). Complimentary Pro single-robot entitlements and annual or perpetual commercial options apply strictly under approved written terms for qualified complete-robot orders.
 
 ## 3. Contact Commercial Desk
