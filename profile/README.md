@@ -34,7 +34,7 @@
 </p>
 
 > **⚡ 30-Second Runnable CLI (`0` Third-Party Deps)**: `pip install --no-deps git+https://github.com/guma-robots/guma-unitree-devkit.git@v1.4.0 && guma catalog`  
-> **⭐ Star our repositories** to track 2026 Unitree G1 / H2-X / R1 / Go2 / B2 SDK2 & Sim2Real updates · **📦 [Hardware Quote / EXW-FOB-DDP Inquiry](https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=readme&utm_campaign=org_profile)** · **🔍 [48-Pt Used Inspection (`robotandpet.com`)](https://robotandpet.com/en/guides/48-point-video-inspection.html?utm_source=github&utm_medium=readme&utm_campaign=org_profile)** · **💬 [Developer Q&A](https://github.com/guma-robots/guma-unitree-devkit/discussions)**
+> **🌐 [Interactive Field Kit (`guma-robots.github.io`)](https://guma-robots.github.io/)** · **⭐ Star our repositories** to track 2026 Unitree G1 / H2-X / R1 / Go2 / B2 SDK2 & Sim2Real updates · **📦 [Hardware Quote / EXW-FOB-DDP Inquiry](https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=readme&utm_campaign=org_profile)** · **🔍 [48-Pt Used Inspection (`robotandpet.com`)](https://robotandpet.com/en/guides/48-point-video-inspection.html?utm_source=github&utm_medium=readme&utm_campaign=org_profile)** · **💬 [Developer Q&A](https://github.com/guma-robots/guma-unitree-devkit/discussions)**
 
 <table>
   <tr>
