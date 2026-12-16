@@ -13,7 +13,7 @@
 <p>
   <img src="https://img.shields.io/badge/Platforms-Unitree_G1_%7C_H2--X_%7C_R1_%7C_Go2_%7C_As2--W_%7C_B2--Ex-0F172A?style=flat-square" alt="Unitree Platforms">
   <img src="https://img.shields.io/badge/Systems-Robots_Studio_%7C_Motion_Studio_%7C_DAQ_Center-2563EB?style=flat-square" alt="Robots Studio | Motion Studio | DAQ Center">
-  <img src="https://img.shields.io/badge/Open--Source_Tools-12_Runnable_Repos-0D9488?style=flat-square" alt="12 Runnable Open-Source Repositories">
+  <img src="https://img.shields.io/badge/Open--Source_Tools-13_Runnable_Repos-0D9488?style=flat-square" alt="13 Runnable Open-Source Repositories">
   <a href="https://huggingface.co/datasets/zbr/unitree-sim2real-preflight-bench"><img src="https://img.shields.io/badge/Hugging_Face-Sim2Real_Preflight_Bench-F59E0B?style=flat-square" alt="Hugging Face Dataset"></a>
   <a href="https://github.com/guma-robots/guma-unitree-devkit/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0_%7C_MIT-475569?style=flat-square" alt="License"></a>
 </p>
@@ -29,7 +29,7 @@
 <p>
   <a href="https://www.lllrobots.com/en/guides/?utm_source=github&utm_medium=readme&utm_campaign=org_profile"><strong>📖 2026 Unitree Buyer &amp; Engineering Answer Hub (<code>/en/guides/</code>)</strong></a>
   &nbsp;·&nbsp; <a href="https://www.lllrobots.com/guides/?utm_source=github&utm_medium=readme&utm_campaign=org_profile">中文 664 问全指南</a>
-  &nbsp;·&nbsp; <a href="https://github.com/guma-robots/awesome-unitree-robotics"><strong>📚 Awesome Unitree Robotics (v1.1.0 · 120 Verified Links)</strong></a>
+  &nbsp;·&nbsp; <a href="https://github.com/guma-robots/awesome-unitree-robotics"><strong>📚 Awesome Unitree Robotics (v1.1.0 · 121 Verified Links)</strong></a>
   &nbsp;·&nbsp; <a href="https://github.com/guma-robots/awesome-unitree-robotics/blob/main/README_zh.md">中文导航</a>
 </p>
 
@@ -143,6 +143,7 @@ Alongside our flagship specifications and open-standard CLIs (`validate_semantic
 
 | Repository / Dataset | Version | Focus | License |
 | :--- | :---: | :--- | :---: |
+| [`unitree-cyclonedds-doctor`](https://github.com/guma-robots/unitree-cyclonedds-doctor) | `v1.0.0` | Zero-dependency 10s ROS 2 Humble/Jazzy &amp; CycloneDDS NIC, MTU, RTPS port &amp; XML diagnostic CLI | `MIT` |
 | [`unitree-used-inspection-cli`](https://github.com/guma-robots/unitree-used-inspection-cli) | `v1.0.0` | Zero-dependency 48-point pre-owned Unitree &amp; embodied robot inspection validator (`NJ-01..NJ-48`) &amp; JSON/Markdown/HTML5 report CLI | `MIT` |
 | [`humanoid-daq-audit`](https://github.com/guma-robots/humanoid-daq-audit) | `v1.0.0` | Zero-dependency episode QA auditor for Unitree G1/H1-2/Go2, LeRobot &amp; Isaac Lab (frame drops, joint spikes, sync drift, tactile anomalies &amp; HTML5 SVG reports) | `MIT` |
 | [`awesome-unitree-robotics`](https://github.com/guma-robots/awesome-unitree-robotics) | `v1.1.0` | Curated daily-verified index of 95 Unitree SDK/WBC/Teleop/SLAM/VLA repos, 20 arXiv papers &amp; 48-pt hardware inspection links | `Apache-2.0` |
@@ -152,6 +153,7 @@ Alongside our flagship specifications and open-standard CLIs (`validate_semantic
 | [`zbr/unitree-2026-tco-roi-benchmark`](https://huggingface.co/datasets/zbr/unitree-2026-tco-roi-benchmark) | `HF` | Structured 2026 Unitree TCO, buy-vs-rent ROI scenarios &amp; 48-point used inspection checklist (`13+5+7` JSONL rows) | `Apache-2.0` |
 | [`zbr/humanoid-stage-choreography-bench`](https://huggingface.co/datasets/zbr/humanoid-stage-choreography-bench) | `HF` | 8-scenario Unitree G1 stage choreography &amp; 50 Hz stabilization commercial benchmark (`8+6` JSONL rows) | `Apache-2.0` |
 | [`zbr/used-embodied-robot-valuation-48pt-bench`](https://huggingface.co/datasets/zbr/used-embodied-robot-valuation-48pt-bench) | `HF` | Multi-brand (`212` models / `111+` brands) secondary market valuation &amp; JiFuBao 48-point (`NJ-01~NJ-48`) inspection benchmark | `Apache-2.0` |
+| [`zbr/used-vs-new-embodied-robot-tco-2026`](https://huggingface.co/datasets/zbr/used-vs-new-embodied-robot-tco-2026) | `HF` | Used vs new embodied robot price, TCO &amp; multilingual procurement comparison (`220` rows) + [Live HF Space Calculator](https://huggingface.co/spaces/zbr/unitree-used-tco-48pt-calculator) | `Apache-2.0` |
 | [`unitree-layered-semantic-map`](https://github.com/guma-robots/unitree-layered-semantic-map) | `v2.0.0` | Browser 9-layer semantic map editor, ROS 2 `.pgm/.yaml` &amp; `.pcd` importer, Nav2 `KeepoutFilter` + `FollowWaypoints` exporter &amp; multi-floor A* | `Apache-2.0` |
 | [`unitree-app-bridge-sdk`](https://github.com/guma-robots/unitree-app-bridge-sdk) | `v2.0.0` | Local HTTP + SSE + RFC 6455 WebSocket bridge (`unitree-bridge`) with HTML5 cockpit, 50 Hz sim &amp; `unitree_sdk2_python` backend | `Apache-2.0` |
 | [`unitree-quadruped-inspection-mission`](https://github.com/guma-robots/unitree-quadruped-inspection-mission) | `v2.0.0` | 20 Hz quadruped patrol simulator (`B2`/`B2-Ex`/`As2-W`), oilfield + campus logistics + 500 kV grid YAML/JSON templates, thermal/gas pause, RTH &amp; Nav2 exporter | `Apache-2.0` |
