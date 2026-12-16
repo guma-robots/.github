@@ -13,7 +13,7 @@
 <p>
   <img src="https://img.shields.io/badge/Platforms-Unitree_G1_%7C_H2--X_%7C_R1_%7C_Go2_%7C_As2--W_%7C_B2--Ex-0F172A?style=flat-square" alt="Unitree Platforms">
   <img src="https://img.shields.io/badge/Systems-Robots_Studio_%7C_Motion_Studio_%7C_DAQ_Center-2563EB?style=flat-square" alt="Robots Studio | Motion Studio | DAQ Center">
-  <img src="https://img.shields.io/badge/Open--Source_Tools-11_Runnable_Repos-0D9488?style=flat-square" alt="11 Runnable Open-Source Repositories">
+  <img src="https://img.shields.io/badge/Open--Source_Tools-12_Runnable_Repos-0D9488?style=flat-square" alt="12 Runnable Open-Source Repositories">
   <a href="https://huggingface.co/datasets/zbr/unitree-sim2real-preflight-bench"><img src="https://img.shields.io/badge/Hugging_Face-Sim2Real_Preflight_Bench-F59E0B?style=flat-square" alt="Hugging Face Dataset"></a>
   <a href="https://github.com/guma-robots/guma-unitree-devkit/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0_%7C_MIT-475569?style=flat-square" alt="License"></a>
 </p>
@@ -27,11 +27,14 @@
 </p>
 
 <p>
-  <a href="https://www.lllrobots.com/en/guides/"><strong>📖 2026 Unitree Buyer &amp; Engineering Answer Hub (<code>/en/guides/</code>)</strong></a>
-  &nbsp;·&nbsp; <a href="https://www.lllrobots.com/guides/">中文 664 问全指南</a>
-  &nbsp;·&nbsp; <a href="https://github.com/guma-robots/awesome-unitree-robotics"><strong>📚 Awesome Unitree Robotics (v1.1.0 · 119 Verified Links)</strong></a>
+  <a href="https://www.lllrobots.com/en/guides/?utm_source=github&utm_medium=readme&utm_campaign=org_profile"><strong>📖 2026 Unitree Buyer &amp; Engineering Answer Hub (<code>/en/guides/</code>)</strong></a>
+  &nbsp;·&nbsp; <a href="https://www.lllrobots.com/guides/?utm_source=github&utm_medium=readme&utm_campaign=org_profile">中文 664 问全指南</a>
+  &nbsp;·&nbsp; <a href="https://github.com/guma-robots/awesome-unitree-robotics"><strong>📚 Awesome Unitree Robotics (v1.1.0 · 120 Verified Links)</strong></a>
   &nbsp;·&nbsp; <a href="https://github.com/guma-robots/awesome-unitree-robotics/blob/main/README_zh.md">中文导航</a>
 </p>
+
+> **⚡ 30-Second Runnable CLI (`0` Third-Party Deps)**: `pip install --no-deps git+https://github.com/guma-robots/guma-unitree-devkit.git@v1.4.0 && guma catalog`  
+> **⭐ Star our repositories** to track 2026 Unitree G1 / H2-X / R1 / Go2 / B2 SDK2 & Sim2Real updates · **📦 [Hardware Quote / EXW-FOB-DDP Inquiry](https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=readme&utm_campaign=org_profile)** · **🔍 [48-Pt Used Inspection (`robotandpet.com`)](https://robotandpet.com/en/guides/48-point-video-inspection.html?utm_source=github&utm_medium=readme&utm_campaign=org_profile)** · **💬 [Developer Q&A](https://github.com/guma-robots/guma-unitree-devkit/discussions)**
 
 <table>
   <tr>
