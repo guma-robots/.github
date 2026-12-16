@@ -27,7 +27,9 @@
 </p>
 
 <p>
-  <a href="https://github.com/guma-robots/awesome-unitree-robotics"><strong>📚 Awesome Unitree Robotics (v1.1.0 · 119 Verified SDKs, WBC, DAQ, 48-Pt Inspection &amp; Papers)</strong></a>
+  <a href="https://www.lllrobots.com/en/guides/"><strong>📖 2026 Unitree Buyer &amp; Engineering Answer Hub (<code>/en/guides/</code>)</strong></a>
+  &nbsp;·&nbsp; <a href="https://www.lllrobots.com/guides/">中文 664 问全指南</a>
+  &nbsp;·&nbsp; <a href="https://github.com/guma-robots/awesome-unitree-robotics"><strong>📚 Awesome Unitree Robotics (v1.1.0 · 119 Verified Links)</strong></a>
   &nbsp;·&nbsp; <a href="https://github.com/guma-robots/awesome-unitree-robotics/blob/main/README_zh.md">中文导航</a>
 </p>
 
@@ -143,6 +145,8 @@ Alongside our flagship specifications and open-standard CLIs (`validate_semantic
 | [`guma-unitree-devkit`](https://github.com/guma-robots/guma-unitree-devkit) | `v1.4.0` | Unified `guma` CLI, ROS 2 Humble + CycloneDDS Docker recipe, MuJoCo G1 guard &amp; `unitree_sdk2_python` state monitor | `Apache-2.0` |
 | [`unitree-sim2real-preflight-bench`](https://github.com/guma-robots/unitree-sim2real-preflight-bench) | `v2.0.0` | `cyclonedds-doctor` host NIC/MTU/UDP/XML diagnostics, ROS 2 Humble/Jazzy Docker generator &amp; Isaac Lab / MuJoCo / SDK2 Sim2Real checks | `Apache-2.0` |
 | [`zbr/unitree-sim2real-preflight-bench`](https://huggingface.co/datasets/zbr/unitree-sim2real-preflight-bench) | `HF` | Open Hugging Face benchmark dataset for Unitree Sim2Real kinematic &amp; network preflight checks | `Apache-2.0` |
+| [`zbr/unitree-2026-tco-roi-benchmark`](https://huggingface.co/datasets/zbr/unitree-2026-tco-roi-benchmark) | `HF` | Structured 2026 Unitree TCO, buy-vs-rent ROI scenarios &amp; 48-point used inspection checklist (`13+5+7` JSONL rows) | `Apache-2.0` |
+| [`zbr/humanoid-stage-choreography-bench`](https://huggingface.co/datasets/zbr/humanoid-stage-choreography-bench) | `HF` | 8-scenario Unitree G1 stage choreography &amp; 50 Hz stabilization commercial benchmark (`8+6` JSONL rows) | `Apache-2.0` |
 | [`unitree-layered-semantic-map`](https://github.com/guma-robots/unitree-layered-semantic-map) | `v2.0.0` | Browser 9-layer semantic map editor, ROS 2 `.pgm/.yaml` &amp; `.pcd` importer, Nav2 `KeepoutFilter` + `FollowWaypoints` exporter &amp; multi-floor A* | `Apache-2.0` |
 | [`unitree-app-bridge-sdk`](https://github.com/guma-robots/unitree-app-bridge-sdk) | `v2.0.0` | Local HTTP + SSE + RFC 6455 WebSocket bridge (`unitree-bridge`) with HTML5 cockpit, 50 Hz sim &amp; `unitree_sdk2_python` backend | `Apache-2.0` |
 | [`unitree-quadruped-inspection-mission`](https://github.com/guma-robots/unitree-quadruped-inspection-mission) | `v2.0.0` | 20 Hz quadruped patrol simulator (`B2`/`B2-Ex`/`As2-W`), oilfield + campus logistics + 500 kV grid YAML/JSON templates, thermal/gas pause, RTH &amp; Nav2 exporter | `Apache-2.0` |
