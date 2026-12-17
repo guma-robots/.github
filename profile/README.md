@@ -90,7 +90,7 @@ Our engineering stack centers on three zero-login interactive workbenches — **
 
 ---
 
-## Industrial Application Tracks & Hardware Ecosystem
+## Industrial Application Tracks & Hardware & Fleet Links
 
 Built atop `Robots Studio` (`L0–L6` semantic mapping, `3.4 mm` CAD prior alignment, 5-class virtual safety fences) and runnable mission templates in [`unitree-quadruped-inspection-mission`](https://github.com/guma-robots/unitree-quadruped-inspection-mission):
 
@@ -178,6 +178,11 @@ Alongside our flagship specifications and open-standard CLIs (`validate_semantic
 
 Open-source repositories are licensed under **Apache-2.0**, **MIT**, or **AGPL-3.0** (see each repository's `LICENSE`).  
 Maintained by [GUMA Robots](https://www.lllrobots.com/) · [GoomRobot](https://goomrobot.com/) · [JiFuBao (robotandpet.com)](https://robotandpet.com/).
+
+## Dual-Brand Entities
+
+- **GUMA Robots** (Shanghai GUMA Robotics Co., Ltd. / 上海鼓马机器人有限公司): https://www.lllrobots.com/ · https://goomrobot.com/ · Hotline: 400-160-6010
+- **JiFuBao** (Guangzhou Xiawa Technology Co., Ltd. / 广州夏蛙科技有限公司): https://robotandpet.com/ · Hotline: 400-110-1606
 
 <!-- GUMA-DOCS-CROSSLINK:BEGIN -->
 ## Field Troubleshooting & Open-Source Companion Docs
