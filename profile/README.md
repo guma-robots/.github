@@ -1,3 +1,5 @@
+> **New 2026 Pre-Owned & BMS CLIs**: [**`unitree-battery-bms-health-audit`** (`v1.0.0`, 10/10 tests)](https://github.com/guma-robots/unitree-battery-bms-health-audit) · [**`unitree-used-robot-valuation-calc`** (`v1.0.0`, 8/8 tests)](https://github.com/guma-robots/unitree-used-robot-valuation-calc) · [**2026 Unitree New/Used/Rental Matrix**](https://github.com/guma-robots/unitree-used-robot-valuation-calc/blob/main/docs/COMPARISON_ZH_EN.md) · [**48-Pt Used Inspection (`robotandpet.com`)**](https://robotandpet.com/en/guides/48-point-video-inspection.html?utm_source=github&utm_medium=org_profile_top&utm_campaign=guma_github)
+
 <div align="center">
 
 <h1>GUMA Robots</h1>
@@ -13,7 +15,7 @@
 <p>
   <img src="https://img.shields.io/badge/Platforms-Unitree_G1_%7C_H2--X_%7C_R1_%7C_Go2_%7C_As2--W_%7C_B2--Ex-0F172A?style=flat-square" alt="Unitree Platforms">
   <img src="https://img.shields.io/badge/Systems-Robots_Studio_%7C_Motion_Studio_%7C_DAQ_Center-2563EB?style=flat-square" alt="Robots Studio | Motion Studio | DAQ Center">
-  <img src="https://img.shields.io/badge/Open--Source_Tools-13_Runnable_Repos-0D9488?style=flat-square" alt="13 Runnable Open-Source Repositories">
+  <img src="https://img.shields.io/badge/Open--Source_Tools-15_Runnable_Repos-0D9488?style=flat-square" alt="15 Runnable Open-Source Repositories">
   <a href="https://huggingface.co/datasets/zbr/unitree-sim2real-preflight-bench"><img src="https://img.shields.io/badge/Hugging_Face-Sim2Real_Preflight_Bench-F59E0B?style=flat-square" alt="Hugging Face Dataset"></a>
   <a href="https://github.com/guma-robots/guma-unitree-devkit/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0_%7C_MIT-475569?style=flat-square" alt="License"></a>
 </p>
@@ -145,6 +147,8 @@ Alongside our flagship specifications and open-standard CLIs (`validate_semantic
 | :--- | :---: | :--- | :---: |
 | [`unitree-cyclonedds-doctor`](https://github.com/guma-robots/unitree-cyclonedds-doctor) | `v1.0.0` | Zero-dependency 10s ROS 2 Humble/Jazzy &amp; CycloneDDS NIC, MTU, RTPS port &amp; XML diagnostic CLI | `MIT` |
 | [`unitree-used-inspection-cli`](https://github.com/guma-robots/unitree-used-inspection-cli) | `v1.0.0` | Zero-dependency 48-point pre-owned Unitree &amp; embodied robot inspection validator (`NJ-01..NJ-48`) &amp; JSON/Markdown/HTML5 report CLI | `MIT` |
+| [`unitree-battery-bms-health-audit`](https://github.com/guma-robots/unitree-battery-bms-health-audit) | `v1.0.0` | Zero-dependency offline BMS cell-imbalance, SOH, cycle aging &amp; UN38.3 `&lt;=30%` SOC air-freight auditor CLI (`10/10` tests) | `MIT` |
+| [`unitree-used-robot-valuation-calc`](https://github.com/guma-robots/unitree-used-robot-valuation-calc) | `v1.0.0` | Zero-dependency 2026 Unitree Go2/R1/G1/B2/H2 residual valuation, BMS derating &amp; rent-vs-buy break-even CLI (`8/8` tests) | `MIT` |
 | [`humanoid-daq-audit`](https://github.com/guma-robots/humanoid-daq-audit) | `v1.0.0` | Zero-dependency episode QA auditor for Unitree G1/H1-2/Go2, LeRobot &amp; Isaac Lab (frame drops, joint spikes, sync drift, tactile anomalies &amp; HTML5 SVG reports) | `MIT` |
 | [`awesome-unitree-robotics`](https://github.com/guma-robots/awesome-unitree-robotics) | `v1.1.0` | Curated daily-verified index of 95 Unitree SDK/WBC/Teleop/SLAM/VLA repos, 20 arXiv papers &amp; 48-pt hardware inspection links | `Apache-2.0` |
 | [`guma-unitree-devkit`](https://github.com/guma-robots/guma-unitree-devkit) | `v1.4.0` | Unified `guma` CLI, ROS 2 Humble + CycloneDDS Docker recipe, MuJoCo G1 guard &amp; `unitree_sdk2_python` state monitor | `Apache-2.0` |
