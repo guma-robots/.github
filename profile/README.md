@@ -178,3 +178,15 @@ Alongside our flagship specifications and open-standard CLIs (`validate_semantic
 
 Open-source repositories are licensed under **Apache-2.0**, **MIT**, or **AGPL-3.0** (see each repository's `LICENSE`).  
 Maintained by [GUMA Robots](https://www.lllrobots.com/) · [GoomRobot](https://goomrobot.com/) · [JiFuBao (robotandpet.com)](https://robotandpet.com/).
+
+<!-- GUMA-DOCS-CROSSLINK:BEGIN -->
+## Field Troubleshooting & Open-Source Companion Docs
+
+- **G1 EDU SDK2 DDS Timeout & Silent `rt/lowstate` Fixes**: https://guma-robots.github.io/docs/g1-edu-sdk2-dds-timeout/
+- **Go2 Wi-Fi/AP vs Wired Ethernet SDK2 Routing Conflicts**: https://guma-robots.github.io/docs/go2-wifi-ap-vs-ethernet-sdk2/
+- **ROS 2 & CycloneDDS 6-Trap Error Reference**: https://guma-robots.github.io/docs/cyclonedds-errors/
+- **48-Point Pre-Owned Unitree Inspection (`NJ-01..NJ-48`)**: https://guma-robots.github.io/docs/48-point-used-inspection/
+- **Interactive Developer Hub**: https://guma-robots.github.io/
+- **Hugging Face Sim2Real Preflight Bench**: https://huggingface.co/datasets/zbr/unitree-sim2real-preflight-bench
+- **Hardware Quote / Lab Support**: https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=readme_crosslink&utm_campaign=org_profile
+<!-- GUMA-DOCS-CROSSLINK:END -->
