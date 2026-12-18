@@ -31,7 +31,7 @@
 <p>
   <a href="https://www.lllrobots.com/en/guides/?utm_source=github&utm_medium=readme&utm_campaign=org_profile"><strong>📖 2026 Unitree Buyer &amp; Engineering Answer Hub (<code>/en/guides/</code>)</strong></a>
   &nbsp;·&nbsp; <a href="https://www.lllrobots.com/guides/?utm_source=github&utm_medium=readme&utm_campaign=org_profile">中文 664 问全指南</a>
-  &nbsp;·&nbsp; <a href="https://github.com/guma-robots/awesome-unitree-robotics"><strong>📚 Awesome Unitree Robotics (v1.1.0 · 121 Verified Links)</strong></a>
+  &nbsp;·&nbsp; <a href="https://github.com/guma-robots/awesome-unitree-robotics"><strong>📚 Awesome Unitree Robotics (v1.1.0 · 150 Verified Links)</strong></a>
   &nbsp;·&nbsp; <a href="https://github.com/guma-robots/awesome-unitree-robotics/blob/main/README_zh.md">中文导航</a>
 </p>
 
@@ -56,6 +56,19 @@
 </div>
 
 ---
+
+<!-- HERO_VISUAL_30S:START -->
+<div align="center">
+  <table>
+    <tr>
+      <td width="33%" align="center"><img src="https://www.lllrobots.com/assets/media/motion_feat_04_boxing_battle.webp" alt="Unitree G1 live hardware showcase"><br><sub><strong>G1 Stage &amp; Control</strong> · <a href="https://www.lllrobots.com/motion-demo/?utm_source=github&utm_medium=org_hero&utm_campaign=guma_github">Motion Studio Demo</a></sub></td>
+      <td width="33%" align="center"><img src="https://www.lllrobots.com/assets/media/cover_en_quadruped_inspection_16x9.webp" alt="Unitree B2 industrial patrol"><br><sub><strong>B2 / Go2 Patrol</strong> · <a href="https://www.lllrobots.com/studio-demo/?utm_source=github&utm_medium=org_hero&utm_campaign=guma_github">Robots Studio Demo</a></sub></td>
+      <td width="33%" align="center"><img src="https://robotandpet.com/api/v1/assets/real-shots/go2-edu-bj-front.webp" alt="Unitree Go2 EDU 48-point pre-owned bench check"><br><sub><strong>Go2 EDU 48-Pt Check</strong> · <a href="https://robotandpet.com/en/guides/48-point-video-inspection.html?utm_source=github&utm_medium=org_hero&utm_campaign=guma_github">JiFuBao Pre-Owned</a></sub></td>
+    </tr>
+  </table>
+  <p><strong>30-Second Quickstart:</strong> <code>git clone https://github.com/guma-robots/guma-unitree-devkit.git</code> &nbsp;|&nbsp; <a href="https://www.lllrobots.com/daq-demo/?utm_source=github&utm_medium=org_hero&utm_campaign=guma_github"><strong>DAQ Center (No Login)</strong></a> &nbsp;|&nbsp; <a href="https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=org_hero&utm_campaign=guma_github"><strong>Request Fleet / Rental Quote</strong></a></p>
+</div>
+<!-- HERO_VISUAL_30S:END -->
 
 ## Flagship Systems & Online Workbenches
 
